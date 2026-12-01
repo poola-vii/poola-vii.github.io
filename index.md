@@ -59,7 +59,7 @@ Microsoft Store の掲載ページには、Microsoft の定めにより本人の
 
 ## サポート
 
-窓口は <https://github.com/poola-vii/support> で、TwoTile・Nintimer・HamonPlayer で共通です。投稿には GitHub のアカウントが要ります（無料で作れます）。どのソフトのことか分かるように書いてください。**TwoTile と HamonPlayer** については、GitHub のアカウントがない方向けに、メール（`poola.vii.support@gmail.com`）でも受け付けます。
+窓口は、TwoTile・Nintimer・HamonPlayer で共通の2つです。**おすすめは <https://github.com/poola-vii/support> です。** 投稿には GitHub のアカウントが要ります（無料で作れます）。GitHub のアカウントがない方は、メール（`poola.vii.support@gmail.com`）でも受け付けます。どちらの窓口でも、どのソフトのことか分かるように書いてください。
 
 - 不具合の報告・使い方の質問・要望 — 上のリポジトリの Issues から、用意したフォームを選んでください
 - 脆弱性の報告 — 同じリポジトリの Security タブから Private Vulnerability Reporting で送ってください。**公開の Issue には書かないでください**

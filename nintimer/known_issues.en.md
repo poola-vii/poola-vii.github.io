@@ -4,7 +4,7 @@ title: Known issues
 lang: en
 ---
 
-These are the known issues in Nintimer 1.0.2 (public beta), and the environments where it has been tested.
+These are the known issues in Nintimer 1.0.3 (public beta), and the environments where it has been tested.
 
 If you notice anything, let us know through the [support contact](support.en.md). We'll add what we learn to this page.
 
@@ -42,7 +42,7 @@ If you use start and end times, the time window becomes active from your saved s
 
 ### Start and end times are treated as times of day
 
-The time window has no date. It starts timing at the start time on each day. After the time window ends, the timer stays red for the rest of that day, and when the date changes, it shows the next day's time window as waiting for its start (gray). So if you set up the next morning's time window the evening before, the timer is red that evening (because that day's time window has ended) and turns gray at midnight.
+The time window has no date. It starts timing at the start time on each day. After the time window ends, the timer stays in its time-up color (red with the default colors) for the rest of that day, and when the date changes, it shows the next day's time window as waiting for its start (gray). So if you set up the next morning's time window the evening before, the timer shows its time-up color that evening (because that day's time window has ended) and turns gray at midnight.
 
 ## Things to watch out for
 

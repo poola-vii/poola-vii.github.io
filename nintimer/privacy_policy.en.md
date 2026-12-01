@@ -4,7 +4,7 @@ title: Privacy Policy
 lang: en
 ---
 
-**Established: 2026-10-29 / Applies to: Nintimer 1.0.2 (Microsoft Store version and portable version)**
+**Established: 2026-10-29 / Revised: 2026-11-16 (URLs in the "Terms, licenses, and download sources" window now open in your default browser; added colors to the settings) / Applies to: Nintimer 1.0.3 (Microsoft Store version and portable version)**
 
 > **This is a reference translation.** The [Japanese version](privacy_policy.md) of this Privacy Policy is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§9).
 
@@ -29,7 +29,7 @@ The Software doesn't do any of the following:
 - Show ads or collect information for ads
 - Connect to any server, including to check for updates
 
-The Software has no feature that communicates over the network. The "Terms, licenses, and download sources" window in the app doesn't open web pages either.
+The Software has no feature that communicates over the network. The "Terms, licenses, and download sources" window in the app doesn't load web pages inside it either. When you click a URL in that window, the Software passes the URL to your default browser to open it. The browser loads and shows the page, and the Software doesn't send anything.
 
 ## 2. Information handled on your PC
 
@@ -38,7 +38,7 @@ To work, the Software handles the following information **only on your PC**. **I
 | Information | Purpose | Where it's kept |
 |:---|:---|:---|
 | The timer's state (values while timing or stopped) | To show the timer | In memory only. It's gone when the app closes |
-| Your settings (timer mode, time limit, start and end times, display size, progress bar position and direction, display language, timer position) | To restore them the next time you start the app | The settings file in §3 below |
+| Your settings (timer mode, time limit, start and end times, display size, progress bar position and direction, colors, display language, timer position) | To restore them the next time you start the app | The settings file in §3 below |
 | A record of when the timer's position was corrected automatically (the position before and after, and the positions and sizes of the displays at that time) | To investigate problems | The log file in §3 below |
 | The ID numbers of the apps' windows you used most recently (window and process numbers, up to 8) | To give keyboard input back to your slide show or other app after you use the timer's menu, Settings, or other windows | In memory only. It's gone when the app closes |
 | A record of when keyboard input was given back (the ID number of the window it was given back to, the ID number of the window that has keyboard input afterward, and whether it succeeded) | To investigate problems | The log file in §3 below |
@@ -67,10 +67,11 @@ See the Third-Party Notices for the software included in the Software. None of i
 
 ## 5. Information on download sites and the support contact
 
-We use **GitHub** and the **Microsoft Store** to distribute the Software, and **GitHub** for support. **Your use of these services is subject to the policies of their operators**, not ours.
+We use **GitHub**, the **Microsoft Store**, and **Vector** to distribute the Software, and **GitHub** and email for support. **Your use of these services is subject to the policies of their operators**, not ours.
 
-- Anything posted to the support contact (https://github.com/poola-vii/support) **can be read by anyone** on GitHub. Before you post, check that it doesn't include information you don't want to share.
-- We use what you send us only to investigate and respond to it. We don't use it for any other purpose.
+- Anything posted to the support contact on GitHub (https://github.com/poola-vii/support) **can be read by anyone** on GitHub. Before you post, check that it doesn't include information you don't want to share.
+- **We don't make public** what you send us by email or your email address. When we share what we found with other users, we make sure you can't be identified.
+- We use what you send us and your email address only to investigate and respond to it. We don't use them for any other purpose, and we don't give them to third parties.
 
 ## 6. Children
 
@@ -82,7 +83,7 @@ We'll update this policy when the Software's behavior changes. We'll announce ch
 
 ## 8. Contact
 
-https://github.com/poola-vii/support. For details, see "Support."
+https://github.com/poola-vii/support (recommended), or email `poola.vii.support@gmail.com`. For details, see "Support."
 
 The Software is provided by an individual living in Japan. Under Microsoft's rules, the provider's real name is shown on the Microsoft Store listing page.
 

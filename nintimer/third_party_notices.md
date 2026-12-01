@@ -3,7 +3,7 @@ layout: page
 title: 第三者ライセンス
 ---
 
-**対象: Nintimer 1.0.2（Microsoft Store 版・ポータブル版）**
+**対象: Nintimer 1.0.3（Microsoft Store 版・ポータブル版）**
 
 Nintimer には、次の第三者ソフトウェアが含まれています。提供者が定める条件が適用されます。以下に、ライセンスが求める表示を掲げます。
 
@@ -45,7 +45,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
-同梱するランタイムの再頒布には .NET Library License（https://dotnet.microsoft.com/dotnet_library_license.htm）が適用されます。これに従い、利用条件 §7 に、Microsoft と .NET を保護する条項を置いています。要点は次のとおりです。
+同梱するランタイムの再頒布には .NET Library License（<https://dotnet.microsoft.com/dotnet_library_license.htm>）が適用されます。これに従い、利用条件 §7 に、Microsoft と .NET を保護する条項を置いています。要点は次のとおりです。
 
 - Microsoft は .NET について**いかなる保証も行わず**、いかなる損害についても責任を負いません。
 - 利用者は .NET を、リバースエンジニアリング、逆コンパイル、逆アセンブルしないものとします（適用される法令がこれを明示的に認める範囲を除きます）。
@@ -55,6 +55,6 @@ SOFTWARE.
 
 ## この表示について
 
-Nintimer が使うソフトウェアを増やしたり、版を上げたりしたときは、この文書を改めます。抜けや誤りに気づかれたときは、問い合わせ窓口（https://github.com/poola-vii/support）へお知らせください。
+Nintimer が使うソフトウェアを増やしたり、版を上げたりしたときは、この文書を改めます。抜けや誤りに気づかれたときは、問い合わせ窓口（<https://github.com/poola-vii/support>）へお知らせください。
 
 © 2026 poola-vii

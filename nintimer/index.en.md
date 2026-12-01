@@ -23,7 +23,8 @@ You can use it even where you can't use a presenter view (such as PowerPoint's P
 - **Leaves your slide keys alone** — It doesn't take the keyboard focus, so your keys for moving between slides still go to your presentation app. You can control the timer with just your mouse.
 - **Works during a full-screen slide show** — Right-click the timer to start, pause, or open Settings. If it gets in the way, drag it somewhere else.
 - **For talks that don't go as planned** — With a time limit or counting up, if something goes wrong, right-click and select **Pause**, and then **Resume** to continue from where you paused (the paused time isn't counted). If your presentation didn't actually start, select **Pause**, and then **Start over** to time again from zero. When you finish, select **Pause**, and the value at that moment stays on screen.
-- **Three timing modes** — A time limit (for example, 20 minutes), start and end times (for example, 13:00 to 13:30), or counting up. When time is up, the timer turns red, and with a time limit it counts the overtime, like `+03:05`.
+- **Three timing modes** — A time limit (for example, 20 minutes), start and end times (for example, 13:00 to 13:30), or counting up. When time is up, the timer changes color (red with the default colors), and with a time limit it counts the overtime, like `+03:05`.
+- **Colors that match your slides** — Choose the timer's colors from Black, White, Navy, Dark green, or Dark red. Pick the one closest to your slide background, and the timer's box blends into your slides.
 - **English and Japanese** — It follows the Windows display language, and you can also choose the language in Settings.
 
 ## Requirements
@@ -50,6 +51,7 @@ Search for "Nintimer" in the Microsoft Store and install it. The Store keeps it 
 **For PCs that can't use the Microsoft Store.** No installation is needed. Put `nintimer.exe` anywhere you like and run it.
 
 - Download: <https://github.com/poola-vii/Nintimer-releases/releases>
+- **It's also on Vector** (a Japanese site; the ZIP includes a description, the Terms of Use, the Privacy Policy, and the Third-Party Notices, all in Japanese). We put some of the versions on Vector, so **check this page to see which version is the latest.**<!-- TODO: Add the URL of the Vector description page at the start of the parentheses after "It's also on Vector" (business sends it after the application. ADR-0017) -->
 - When you recommend Nintimer to others, share this page instead of the file. If someone gives you the file, check that it's genuine with "Check the file you downloaded" below before you use it (the rules for sharing are in §4 of the [Terms of Use](terms.en.md)).
 
 **The portable version isn't signed.** Because of this:
@@ -67,9 +69,16 @@ Get-FileHash .\nintimer.exe -Algorithm SHA256
 
 | Version | File | SHA-256 |
 |:---|:---|:---|
+| 1.0.3 | `nintimer.exe` | `91D23573E0F7E8D08233C27F0653198FEDD2B1809CE3258E4B4F9EA67ABDAD15` |
 | 1.0.2 | `nintimer.exe` | `3F7E2B989F3152F4D3A04B69D8A599276F0DD6D770E19767D4CD9E17AC297C1B` |
 
 If the value doesn't match, don't use the file.
+
+For a ZIP from Vector, **compare the extracted `nintimer.exe` with the table above.** The value of `nintimer.exe` is the one to trust. The value of the ZIP itself is an extra check that the package is the same as the original (Vector may change file names to lowercase, so look it up by version).
+
+| Version | File | SHA-256 |
+|:---|:---|:---|
+| 1.0.3 | `Nintimer_1.0.3.zip` (Vector) | `C924D05A20BA24D4C378F370B85D8D528EBD0E6976E1870E01E7BDD0FA4085E7` |
 
 ## Getting started
 
