@@ -18,7 +18,7 @@ Dates are in Japan Standard Time. The Microsoft Store version, the setup.exe ver
 
 ---
 
-## 1.0.7 — Not yet released (the date is added on release)
+## 1.0.7 — 2026-12-06
 
 The first released version of the phone version (Android) (public beta).
 
