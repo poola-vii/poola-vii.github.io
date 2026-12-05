@@ -4,7 +4,7 @@ title: How to Collect Logs
 lang: en
 ---
 
-When HamonPlayer doesn't work as expected, follow these steps to get the records (the log) we need to look into it. Include them when you [contact support](support.en.md).
+When HamonPlayer doesn't work as expected, follow these steps to get the records (the log) we need to look into it. Include them when you [contact support](support.en.md). For the phone version (Android), see "4. Logs of the phone version (Android)" below.
 
 **The log includes the locations of your song files (folder names and song file names).** These locations may include your Windows user name (for example, `C:\Users\<user name>\Music\…`). **Always read the copied text yourself before you send it.** If there's anything you don't want to share, remove it or replace it with something like `***` before you send it.
 
@@ -60,13 +60,32 @@ When you use HamonPlayer in English, the log is written in English too.
 The log alone often isn't enough, so please include the following. **With the first three, we can look into most problems.**
 
 - **What you did and what happened.** If you can, list the steps in order, and tell us when it happened.
-- **The HamonPlayer version.** Right-click the icon and open **Help**. The version is on the last line (for example, `HamonPlayer 1.0.6`). Also tell us whether it's the Microsoft Store version or the setup.exe version.
+- **The HamonPlayer version.** Right-click the icon and open **Help**. The version is on the last line (for example, `HamonPlayer 1.0.7`). Also tell us whether it's the Microsoft Store version or the setup.exe version.
 - **The Windows version.** "Edition", "Version", and "OS build" in Settings > System > About.
 - If the icon is red, the message you see when you point at the icon.
 - If a song doesn't play, the format of that song file (its extension, such as mp3 or m4a).
 - If HamonPlayer pauses by itself, the name of the app that was playing sound at that time.
 
 You usually **don't** need to send the settings file (`settings.json`) or the play data (`values.tsv`), because both contain the locations of your music folders. If we need them, we'll ask. **Don't send the song files themselves.**
+
+## 4. Logs of the phone version (Android)
+
+The phone version also writes its activity record to one file per month. The files are in the app-specific location on the phone, and you can't open them with a files app, so you send them from the app.
+
+1. On your phone, open HamonPlayer, tap ⋮ at the top right, and open **Help**.
+2. Tap **Send log**. The log files for this month and last month go to the Android share screen.
+3. Choose where to send them.
+   - **By email:** Choose an email app (such as Gmail), enter `poola.vii.support@gmail.com` as the recipient, and send it. The log is attached as files.
+   - **To paste into a GitHub issue:** Send the files to an app that can store files (such as Google Drive), open them on your PC, and, as in section 2 above, copy only the lines from around the time the problem happened.
+
+**The phone version's log includes the locations of song files on your PC (which may include your Windows user name), the PC's name and its address in your home network, and the phone's model name.** Even when you send the files as they are, read them before you send them. HamonPlayer never sends the log by itself.
+
+Please also tell us:
+
+- **What you did, and what happened.** If you can, list the steps in order, and the time it happened.
+- **The HamonPlayer version.** It's at the bottom of the **Help** screen (tap ⋮) (for example, `HamonPlayer 1.0.7`). Also the version of the PC version.
+- **The phone model and the Android version.** Search for "Android version" in the phone's **Settings**.
+- If the phone showed a message, what it said.
 
 ## Where to send it
 

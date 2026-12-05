@@ -26,7 +26,7 @@ HamonPlayer is for people who have thousands of songs on their PC and like to le
 - **Keeps your play data safe** — HamonPlayer backs up the play data for your songs every day. When you change PCs, you can export it to one file and import it on the new PC.
 - **English and Japanese** — HamonPlayer follows the Windows display language, and you can also choose the language in Settings.
 
-A phone version (Android) will come after the PC version. It's an app that lets you sync your top songs from your PC to your phone over your home Wi-Fi.
+**There's also a phone version (Android).** It's an app for listening to your top songs, synced from your PC to your phone over your home Wi-Fi. What you play, skip, and like on the phone is added to the play data on your PC at the next sync. Songs come only from your PC, so you use it together with the PC version.
 
 ## Requirements
 
@@ -36,6 +36,8 @@ A phone version (Android) will come after the PC version. It's an app that lets 
 | .NET | **Not required.** Everything it needs to run is included |
 | Song formats | Plays music in wma, mp3, m4a, aac, and flac, and videos in mp4 |
 | Display scale | Tested at 100% and 150% |
+| Phone version | Tested on a Pixel 9a (Android 17) and on an Android 16 emulator. It can be installed on 64-bit (arm64) phones with Android 11 or later |
+| Network (phone version) | Connect your PC and phone to the same Wi-Fi network (your home network). It doesn't use the internet |
 
 For details on the environments we've tested, see [Known issues](known_issues.en.md).
 
@@ -68,13 +70,46 @@ Search for "HamonPlayer" in the Microsoft Store and install it. The Store keeps 
 After you download it, check that it's the same as the one on the distribution site. Run the following in PowerShell, and check that the value matches the table below.
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.6-setup.exe -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.7-setup.exe -Algorithm SHA256
 ```
 
 | Version | File | SHA-256 |
 |:---|:---|:---|
+| 1.0.7 | `HamonPlayer-1.0.7-setup.exe` | `ADF336F82B545EF02BD2E720350FB4F4FEB27E34DB0F514315425EA955EE0CB7` |
 | 1.0.6 | `HamonPlayer-1.0.6-setup.exe` | `B13E9AE54B14B9D6CCC3D48A63316C542DA2007DB187FEB2DD5E78C8B86C77A9` |
 | 1.0.2 | `HamonPlayer-1.0.2-setup.exe` | `AC548EF931FF6A26CFA28D73B258DEC960C257FD9E5BD94D9E014228526F2D21` |
+
+If the value doesn't match, don't use the file.
+
+### Phone version (Android)
+
+**This app is used together with the PC version.** It isn't on Google Play. You download the APK file from the distribution site and install it.
+
+1. On your phone's browser (such as Chrome), open <https://github.com/poola-vii/HamonPlayer-releases/releases>, and in **Assets** of the latest version, tap `HamonPlayer-<version>.apk` to download it. Chrome shows **File might be harmful** (it does this for APK files). Select **Download anyway**.
+2. Open the downloaded file (from the notification when the download finishes, or from the browser's list of downloads).
+3. The first time, the phone shows "For your security, your phone currently isn't allowed to install unknown apps from this source." Tap **Settings**, and turn on **Allow from this source**. Go back. If the install screen doesn't appear, open the file again.
+4. At **Do you want to install this app?**, tap **Install**.
+5. Google Play Protect may show **App scan recommended**. Tap **Scan app**. When it shows **This app looks safe**, tap **Install**.
+6. When it shows **App installed.**, tap **Open**. To continue, see "Phone version" in "Getting started" below.
+
+You can turn **Allow from this source** off again after installing. Turn it on again when you install a new version.
+
+- When you recommend HamonPlayer to others, share this page instead of the file.
+- **The phone version is signed with our distribution key.** Android installs an APK over an installed HamonPlayer only if it's signed with the same key.
+
+**To update the phone version,** download and open the APK of the new version in the same way, and at **Do you want to update this app?**, tap **Update**. Google Play Protect may recommend scanning the new version too (as in step 5 above). You don't need to uninstall first. Your songs, play data, settings, and connection to your PC are kept. The phone version doesn't tell you when a new version is available either.
+
+#### Check the APK
+
+If you download it on a PC, run the following in PowerShell and check that the value shown matches the table below.
+
+```pwsh
+Get-FileHash .\HamonPlayer-1.0.7.apk -Algorithm SHA256
+```
+
+| Version | File | SHA-256 |
+|:---|:---|:---|
+| 1.0.7 | `HamonPlayer-1.0.7.apk` | `1BA2A07562C9009FABD67C7AF68E1C34C4E82D7D04BDF3854F3A6FA43AC6BA95` |
 
 If the value doesn't match, don't use the file.
 
@@ -98,6 +133,17 @@ HamonPlayer appears in Japanese when the Windows display language is Japanese, a
 
 **HamonPlayer doesn't start automatically when Windows starts, at first.** To start it with Windows, select **Start HamonPlayer when Windows starts** on the **General** tab in **Settings…**.
 
+### Phone version
+
+Connect your PC and phone to the same Wi-Fi network first.
+
+1. PC: Right-click the icon, select **Settings…**, and on the **Phone sync** tab, select **Allow syncing to your phone**. **Keep the tab open.** If Windows Firewall asks for permission, allow it.
+2. Phone: Open HamonPlayer and tap the sync icon (a down arrow) at the top right.
+3. Phone: Type the 6-digit code shown on your PC, and tap **Connect**.
+4. Phone: Choose **Songs to sync**, and tap **Sync**.
+
+You type the code only the first time. After that, while the phone is on your home Wi-Fi, it gets your PC's new top songs every hour. HamonPlayer must be running on your PC with syncing allowed. To learn how to use the phone version, tap ⋮ at the top right of the phone app and select **Help** > **How to use**.
+
 ## Keep your play data safe
 
 Your play data grows each time you listen, and you can't make it again. HamonPlayer backs it up every day.
@@ -111,6 +157,7 @@ Your play data and settings are saved in `%LOCALAPPDATA%\HamonPlayer`.
 
 - **To just stop it:** Right-click the icon and select **Exit**. The next time it starts, it continues where it stopped.
 - **To remove the setup.exe version:** In Windows **Settings**, go to **Apps** > **Installed apps**, and uninstall HamonPlayer. **Your play data and settings are kept, and their location is shown.** If you don't need them, delete the `%LOCALAPPDATA%\HamonPlayer` folder (and your backup folder too, if you changed it).
+- **To remove the phone version:** In the phone's **Settings**, go to **Apps**, select HamonPlayer, and tap **Uninstall**. **The synced songs, the play data on the phone, and the settings are deleted.** What you played on the phone and haven't added to your PC yet is deleted too, so sync once first. The play data on your PC stays. To also delete the connection record kept on your PC, select **Remove** for that phone under **Connected phones** on the **Phone sync** tab in **Settings…** on the PC.
 - **To remove the Microsoft Store version:** Uninstall it from **Installed apps** in the same way. **This also deletes your play data and settings** (on a PC where you used the setup.exe version first, they stay). Backups of your play data stay in `HamonPlayer\backups` in your Documents folder, and when you install it again, your play data comes back from them. If you don't need them, delete that folder. To keep everything, export your play data first with **Export play data…**.
 
 ## If something goes wrong
@@ -123,10 +170,10 @@ Your play data and settings are saved in `%LOCALAPPDATA%\HamonPlayer`.
 
 - [Changelog](CHANGELOG.en.md)
 - [Terms of Use](terms.en.md) (reference translation; the Japanese version is the official one)
-- [Privacy Policy](privacy_policy.en.md) (reference translation) — **HamonPlayer doesn't connect to the internet.** Only when you turn on phone sync does it talk to your phone, inside your home network.
+- [Privacy Policy](privacy_policy.en.md) (reference translation) — **HamonPlayer doesn't connect to the internet, on the PC or on the phone.** Only when you turn on phone sync do your PC and phone talk to each other, inside your home network.
 - [Third-Party Notices](third_party_notices.en.md)
 
-You can also read the Terms of Use, the Third-Party Notices, and the official download sources in the app: right-click the icon and select **Help** > **Terms and licenses**.
+You can also read the Terms of Use, the Third-Party Notices, and the official download sources in the app. On the PC, right-click the icon and select **Help** > **Terms and licenses**. On the phone, tap ⋮ at the top right and select **Help** > **Terms and licenses**.
 
 ---
 

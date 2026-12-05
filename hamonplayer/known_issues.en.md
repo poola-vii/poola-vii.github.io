@@ -4,7 +4,7 @@ title: Known issues
 lang: en
 ---
 
-These are the known issues in HamonPlayer 1.0.6 (public beta), and the environments where it has been tested.
+These are the known issues in HamonPlayer 1.0.7 (public beta), and the environments where it has been tested. Issues with the PC version come first, and issues with the phone version (Android) are under "Phone version (Android)" near the end.
 
 If you notice anything, let us know through the [support contact](support.en.md). We'll add what we learn to this page.
 
@@ -52,7 +52,7 @@ HamonPlayer appears in Japanese when the Windows display language is Japanese, a
 
 ### No internet connection, no update notices
 
-HamonPlayer doesn't connect to the internet, and it doesn't tell you when a new version is available. The Microsoft Store keeps the Store version up to date. For the setup.exe version, check the distribution site (https://github.com/poola-vii/HamonPlayer-releases ).
+HamonPlayer doesn't connect to the internet, and it doesn't tell you when a new version is available. The Microsoft Store keeps the Store version up to date. For the setup.exe version and the phone version, check the distribution site (https://github.com/poola-vii/HamonPlayer-releases ).
 
 The only exception: when you turn on **Allow syncing to your phone** on the **Phone sync** tab in **Settings…**, HamonPlayer talks to your phone inside your home network (off by default; for details, see the [Privacy Policy](privacy_policy.en.md)).
 
@@ -112,10 +112,44 @@ This is because HamonPlayer watches your music folders to load songs you add. Be
 
 Changes in network folders may not be reported to HamonPlayer. In that case, new songs are added the next time HamonPlayer starts.
 
+## Phone version (Android)
+
+### By design
+
+- **It isn't on Google Play.** You download the APK file from the distribution site and install it (see the README on the distribution site). To install it, you need to turn on **Allow from this source** for your browser or the app you open it from.
+- **Songs come only from your PC.** It doesn't play other songs on the phone. You need the PC version.
+- **Video songs play as audio only.**
+- **Songs in formats the phone can't play, such as WMA, aren't synced.** HamonPlayer skips them and adds the next top songs instead. To sync them, convert them to a format such as m4a.
+- **Automatic sync works only on your home Wi-Fi.** The phone remembers the Wi-Fi network where it synced with your PC as your home Wi-Fi. It gets songs only while HamonPlayer is running on your PC with syncing allowed.
+
+### Things to watch out for
+
+#### Google Play Protect may recommend scanning the app when you install it
+
+Because the app isn't on Google Play, Google Play Protect may recommend scanning it before you install it. Tap **Scan app**, and when the scan finishes, tap **Install**.
+
+#### If you give away or lose your phone, remove it on your PC
+
+A connected phone can get songs by syncing and add what you played on it to the play data on your PC until you remove it on your PC. If you give away or lose your phone, select **Remove** for that phone under **Connected phones** on the **Phone sync** tab in **Settings…** on your PC. From its next connection on, it isn't accepted.
+
+<!-- threat_model.md C-6, C-7 (the rest of idea 4 and idea 5 were not adopted; use the existing Remove) -->
+
+#### Uninstalling also deletes what you played on the phone and haven't added to your PC yet
+
+When you uninstall the phone version, the synced songs, the play data on the phone, and the settings are deleted, and so is what you played on the phone and haven't added to your PC yet. Sync once first so that it's added to the play data on your PC.
+
+#### The locations of song files on your PC stay on the phone
+
+The phone version receives the play data lines of the songs you sync. The lines include where the song files are on your PC (which may include your Windows user name), and they stay in the app-specific location on the phone and in the phone version's log. The pairing token for connecting to your PC is kept in the app's settings without encryption. Other apps can't read either of these places. For details, see §5 of the [Privacy Policy](privacy_policy.en.md).
+
+<!-- threat_model.md A-1 (idea 9 was not adopted; the phone part of idea 10 is in §5 of the 1.0.7 Privacy Policy) -->
+
 ## Tested environments
 
 We tested the setup.exe version by using it every day on our own PC (Windows 11 Home, 64-bit, x64). The music folders have thousands of songs, including music (wma, mp3, m4a, and aac) and videos (mp4 with H.264 video and AAC audio). Our own music folders have no flac songs, so we tested flac with files we made for testing. We tested on one display at 100% and 150% scale. We tested the English display with **Language** in **Settings…** set to English.
 
 We tested the Store version by installing it from the Microsoft Store on the same PC. We checked installing it, where it keeps your play data, uninstalling it and installing it again, starting HamonPlayer when Windows starts, and that it can't run at the same time as the setup.exe version.
 
-<!-- The Store version sentence was checked on 2026-11-22 with 1.0.2 (T118, acceptance step A44). When you add a tested environment, update every sentence that lists tested environments in docs/public to the same content (rule in Nintimer's README) -->
+We tested the phone version on our own Pixel 9a (Android 17): syncing from the PC (the first sync and automatic sync every hour) and playing songs. On an Android 16 emulator, we tested downloading and installing it with a browser (Chrome), updating it by installing a new version over it, and **Send log** in Help.
+
+<!-- The phone version sentences were written on 2026-12-05 (on the real phone, sync with 1.0.6 and playback with 0.1.x; on the emulator, 1.0.6 and 1.0.7. backlog T146, acceptance.md section 5). The Store version sentence was checked on 2026-11-22 with 1.0.2 (T118, acceptance step A44). When you add a tested environment, update every sentence that lists tested environments in docs/public to the same content (rule in Nintimer's README) -->

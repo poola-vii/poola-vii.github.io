@@ -4,7 +4,7 @@ title: Privacy Policy
 lang: en
 ---
 
-**Established: 2026-11-22 / Applies to: HamonPlayer 1.0.6 (Windows version; Microsoft Store version and setup.exe version)**
+**Established: 2026-11-22 / Revised: 2026-12-05 (added the phone version for Android) / Applies to: HamonPlayer 1.0.7 (Windows version: Microsoft Store version and setup.exe version; phone version: Android)**
 
 > **This is a reference translation.** The [Japanese version](privacy_policy.md) of this Privacy Policy is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§10).
 
@@ -16,25 +16,25 @@ lang: en
 
 ## Summary
 
-- **The Software doesn't connect to the internet.**
+- **The Software doesn't connect to the internet, on the PC or on the phone.**
 - **We don't collect your information.**
-- **All files the Software creates stay on your PC (and in places you choose).**
-- **The Software uses the network only when you turn on "Allow syncing to your phone."** Even then, it talks only to the phones you connect, inside your home network. It doesn't use any outside server.
+- **All files the Software creates stay on your PC and your phone (and in places you choose).**
+- **The Software uses the network only for phone sync.** When you turn on "Allow syncing to your phone" on the PC, your PC and the phones you connect talk to each other inside your home network. It doesn't use any outside server.
 
 ## 1. Information we don't collect
 
 The Software doesn't do any of the following:
 
 - Send usage data, operation history, or activity logs (telemetry or analytics)
-- Get or send information that identifies you or your PC (except that, when you turn on phone sync, your PC answers with its name inside your home network, as described in §5)
+- Get or send information that identifies you, your PC, or your phone (except that, for phone sync, your PC and phone exchange the PC's name and the phone's model name inside your home network, as described in §5)
 - Show ads or collect information for ads
 - Connect to any server on the internet, including to check for updates or to get song information (such as song names or album art)
 
-**How to use** and **What's new** under **Help** in the app open pages that are included in the app, in your browser. They don't open pages on the internet.
+**How to use** and **What's new** under **Help** in the app open pages that are included in the app (on the PC, in your browser; on the phone, in a screen inside the app). They don't open pages on the internet.
 
 ## 2. Information handled on your PC
 
-To work, the Software handles the following information **only on your PC**. **It doesn't send it anywhere** (except for phone sync in §5). For other apps, it handles only whether they're playing sound, and their process names and ID numbers. It doesn't read other apps' screens or text, or what you type on the keyboard.
+To work, the PC version handles the following information **only on your PC**. **It doesn't send it anywhere** (except for phone sync in §5). For other apps, it handles only whether they're playing sound, and their process names and ID numbers. It doesn't read other apps' screens or text, or what you type on the keyboard.
 
 | Information | Purpose | Where it's kept |
 |:---|:---|:---|
@@ -50,7 +50,7 @@ To work, the Software handles the following information **only on your PC**. **I
 | A record of what the app does (the log) | To investigate problems | The log files in §3 below. Deleted after 12 months |
 | Information for phone sync (the PC's certificate, the model names of connected phones, hashes of their pairing tokens, and when each phone was connected and last synced) | To recognize and connect phones | The files in §3 below. Created only if you use phone sync |
 
-## 3. Files the Software creates
+## 3. Files the PC version creates
 
 | | |
 |---|---|
@@ -75,7 +75,7 @@ If you use the Microsoft Store version and there's no `HamonPlayer` folder in th
 
 ### How to remove everything
 
-To stop using the Software:
+To stop using the PC version (for the phone version, see "Uninstalling the phone version" in §5):
 
 - **setup.exe version**: Uninstall it from Windows Settings. The installed files and the registration to start with Windows are removed. **Your play data and settings are kept, and their location is shown.** If you don't need them, delete the `%LOCALAPPDATA%\HamonPlayer` folder yourself.
 - **Microsoft Store version**: Uninstall it from Windows Settings. The files in the app-specific location (play data, settings, and so on) are deleted too. The backups in `HamonPlayer\backups` in your Documents folder are kept. If you don't need them, delete them yourself. If the `%LOCALAPPDATA%\HamonPlayer` folder is still there (when you used the setup.exe version first), delete it yourself too.
@@ -83,29 +83,75 @@ To stop using the Software:
 
 ## 4. Third-party software
 
-See the Third-Party Notices for the software included in the Software. None of it connects to the internet.
+See the Third-Party Notices for the software included in the Software (the PC version and the phone version). None of it connects to the internet.
 
-## 5. Phone sync (communication inside your home network)
+## 5. Phone sync and the phone version
 
-The Software can send your top songs to a phone on the same home network. The phone version (Android) will be released later. When it is, we'll add the information the phone version handles to this policy.
+The Software can send your top songs to a phone on the same home network. On the phone, you use the phone version (an Android app).
 
-- **It's off by default.** It works only when you turn on **Allow syncing to your phone** on the **Phone sync** tab in **Settings…**.
+### Communication between your PC and phone (inside your home network)
+
+- **It's off by default.** It works only when you turn on **Allow syncing to your phone** on the **Phone sync** tab in **Settings…** on the PC.
 - While it's on, your PC listens inside your home network on TCP and UDP port 47823 (or another free TCP port if that one is in use). It accepts connections only from addresses inside a home network (the private addresses 10.0.0.0/8, 172.16.0.0/12, and 192.168.0.0/16, the link-local addresses 169.254.0.0/16 that don't pass through a router, and the addresses of the PC itself, 127.0.0.0/8), and closes all others. However, if you connect your PC to an outside network, such as at a café, and that network uses addresses in the same ranges, your PC listens there too (see the Windows Firewall item below).
-- When a phone sends a signal to look for PCs, your PC answers with its name (the Windows computer name), its port, its certificate fingerprint, and whether it's accepting new phones. It answers only signals from addresses in the same ranges. Other devices on the same network can also learn your PC's name by sending this signal. The certificate fingerprint stays the same for a long time on each PC, so they can also tell from the answer that it's the same PC.
+- To look for your PC, the phone sends a signal inside the Wi-Fi network it's connected to. Your PC answers with its name (the Windows computer name), its port, its certificate fingerprint, and whether it's accepting new phones. It answers only signals from addresses in the same ranges. Other devices on the same network can also learn your PC's name by sending this signal. The certificate fingerprint stays the same for a long time on each PC, so they can also tell from the answer that it's the same PC.
 - To connect a new phone, you type the 6-digit code shown on your PC into the phone. The code is accepted only while that tab is open in the Settings window (even if the window is behind other windows), and it changes every 5 minutes.
 - The communication is encrypted (TLS) with a certificate created on your PC.
-- **What the PC sends to the phone**: the song files chosen for sync, the play data lines for those songs (including where the song files are on your PC), song names and albums, volume adjustment values, and the PC's name.
+- **What the PC sends to the phone**: the song files chosen for sync, the play data lines for those songs (including where the song files are on your PC), song names, artists, and albums, volume adjustment values, and the PC's name.
 - **What the PC receives from the phone**: the phone's model name, and records of what you played on the phone (songs played, Skip, Like, and so on). When **Add what you played on the phone to this PC** is on in Settings, these are added to the play data on your PC.
 - None of this goes through any server on the internet, and none of it reaches us.
 - The first time you allow syncing, Windows Firewall asks for permission.
 - Your PC remembers the networks where your phone has synced as home networks, and it doesn't listen when it is connected to other networks, such as at a café. It remembers only the ID that Windows gives each network (kept in the settings file), and it doesn't send it outside your PC. Until you connect a phone, and while the **Phone sync** tab in Settings is open, your PC listens on any network.
+- The phone version remembers the Wi-Fi network where it synced with your PC as your home Wi-Fi (it updates this each time it syncs), and it syncs automatically (every hour) only while it's connected to that network. It remembers only the phone's address range and the router's address (it doesn't use the Wi-Fi name or location information).
 - If you select **Remove** for a phone under **Connected phones**, that phone isn't accepted from its next connection on.
+
+### Information the phone version handles
+
+To work, the phone version handles the following information **only on your phone**. Apart from talking to your PC as described above, **it doesn't send it anywhere**.
+
+| Information | Purpose | Where it's kept |
+|:---|:---|:---|
+| Song files received from your PC | To play them on the phone | The files in "Files the phone version creates" below. Replaced when you sync again |
+| Play data lines (including where the song files are on your PC), song names, artists, albums, and volume adjustment values | To choose the next song, show song names, and play songs at a similar volume | The files below |
+| Records of what you played on the phone (songs played, Skip, Like, and so on) | To add them to the play data on your PC at the next sync | The files below. Deleted after they're added to the PC |
+| History of songs played | To show History | The files below. Deleted after 12 months |
+| The song and position when you exit | To continue where you stopped | The files below |
+| Information about the connected PC (the PC's name, its address and port in your home network, its certificate fingerprint, and the pairing token) | To recognize the PC and sync with it | The app's settings. The pairing token isn't encrypted, but it's kept where other apps can't read it |
+| How to recognize your home Wi-Fi (the phone's address range and the router's address) | To sync automatically only on your home Wi-Fi | The app's settings |
+| Your settings (songs to sync, automatic sync, whether to normalize volume, and so on) | To restore them the next time you open the app | The app's settings |
+| The current song's name, artist, and album art | To show them in Android notifications, on the lock screen, and in the home screen widget, and to let you control playback with buttons on headphones and similar devices | Given to Android (on your phone). Android may show the song name on connected Bluetooth devices (such as cars and headphones) |
+| The phone's model name | To show which phone it is under **Connected phones** on the PC | Given to your PC (inside your home network) |
+| A record of what the app does (the log) | To investigate problems | The files below. Deleted after 12 months. It includes the locations of song files on your PC, the PC's name and address, the number of songs received, and so on |
+
+The Android permissions the phone version asks for are to show notifications, to keep playing and syncing in the background, and to use the network. It doesn't use location, contacts, photos or other files, the microphone, or the camera.
+
+### Files the phone version creates
+
+| | |
+|---|---|
+| Location | An app-specific location on the phone (`Android/data/com.hamonplayer.android/files`), and the app's settings. Other apps can't read them |
+| Songs | `songs/`. Song files received from your PC |
+| Play data and song list | `values.tsv` (play data), `songs.tsv` (song names and so on), `song-stamps.tsv` (sizes and dates of the songs received) |
+| Records of what you played on the phone | `ratings.tsv`. Records are deleted after they're added to the PC |
+| History | `history/`. One file per month. Files older than 12 months are deleted |
+| The song and position when you exit | `resume.tsv` |
+| Log files | `logs/hamon-<year><month>.log`. One file per month. Files older than 12 months are deleted |
+| Quarantine folder | `quarantine/`. Keeps lines of play data that couldn't be read, and similar data |
+
+The phone version's data isn't included in Android backups (automatic backups to your Google account).
+
+When you tap **Send log** in Help, the app gives this month's and last month's logs to the Android share screen. You choose which app (such as email) to use and who to send them to. The Software never sends the log by itself.
+
+### Uninstalling the phone version
+
+Uninstall HamonPlayer from **Apps** in the phone's **Settings**. **The songs, play data, history, logs, settings, and connection to your PC above are all deleted.** If you check **Keep … of app data** when you confirm the uninstall, the data stays on the phone. To delete the data you kept, open HamonPlayer in **Apps** in **Settings** and uninstall it again.
+
+On your PC, **Connected phones** keeps the phone's model name and a hash of its pairing token. If you don't need them, select **Remove**.
 
 ## 6. Information on download sites and the support contact
 
-We use **GitHub** and the **Microsoft Store** to distribute the Software, and **GitHub** and email for support. **Your use of these services is subject to the policies of their operators**, not ours.
+We use **GitHub** and the **Microsoft Store** to distribute the Software (only GitHub for the phone version), and **GitHub** and email for support. **Your use of these services is subject to the policies of their operators**, not ours.
 
-- Anything posted to the support contact on GitHub (https://github.com/poola-vii/support) **can be read by anyone** on GitHub. Before you post, check that it doesn't include information you don't want to share. The log includes the locations of your music folders, which may include your Windows user name.
+- Anything posted to the support contact on GitHub (https://github.com/poola-vii/support) **can be read by anyone** on GitHub. Before you post, check that it doesn't include information you don't want to share. The log includes the locations of your music folders, which may include your Windows user name (the phone version's log also includes the locations of song files on your PC).
 - **We don't make public** what you send us by email or your email address. When we share what we found with other users, we make sure you can't be identified.
 - We use what you send us and your email address only to investigate and respond to it. We don't use them for any other purpose, and we don't give them to third parties.
 

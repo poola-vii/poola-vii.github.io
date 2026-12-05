@@ -4,7 +4,7 @@ title: Support
 lang: en
 ---
 
-This applies to HamonPlayer 1.0.6 (public beta).
+This applies to HamonPlayer 1.0.7 (public beta). It covers both the PC version (Windows) and the phone version (Android).
 
 ## How to contact us
 
@@ -30,7 +30,7 @@ We don't make public what you send us by email. If we find that it affects other
 Anyone can read public issues. Don't include the following. Even by email, don't send credentials.
 
 - **Personal information**, such as names, addresses, phone numbers, email addresses, or employers
-- **Logs you haven't read and checked.** The log includes the locations of your music folders, which may include your Windows user name. Follow [How to collect logs](log_collection.en.md): read the log, and remove anything you don't want to share before you paste it
+- **Logs you haven't read and checked.** The log includes the locations of your music folders, which may include your Windows user name (the phone version's log also includes the locations of song files on your PC). Follow [How to collect logs](log_collection.en.md): read the log, and remove anything you don't want to share before you paste it
 - **Song files.** Don't attach song files. If you attach a screenshot, hide any song names or folder names you don't want to share
 - **Credentials**, such as passwords, tokens, or API keys
 - **Undisclosed security vulnerabilities**. Use Private Vulnerability Reporting instead
@@ -42,8 +42,8 @@ If we find a post that includes any of these, we may edit or delete it.
 With these three things, we can usually look into the problem:
 
 - **What you did and what happened.** Step by step, if you can, and when it happened.
-- **The HamonPlayer version.** Right-click the icon and open **Help**. The version is on the last line (for example, `HamonPlayer 1.0.6`). Also tell us whether you use the Microsoft Store version or the setup.exe version.
-- **The Windows version.** Edition, Version, and OS build, under Settings > System > About.
+- **The HamonPlayer version.** Right-click the icon and open **Help**. The version is on the last line (for example, `HamonPlayer 1.0.7`). Also tell us whether you use the Microsoft Store version or the setup.exe version. For the phone version, the version is at the bottom of the **Help** screen (tap ⋮ at the top right).
+- **The Windows version.** Edition, Version, and OS build, under Settings > System > About. For the phone version, also tell us the phone model and the Android version (search for "Android version" in the phone's **Settings**).
 
 If the icon is red, it also helps to know the message you see when you point at the icon. If we need the log to look into the problem, see [How to collect logs](log_collection.en.md).
 
@@ -61,7 +61,7 @@ If the icon is red, it also helps to know the message you see when you point at 
 These are things **we can't do**. They don't mean we take your report lightly.
 
 - **Support older versions.** Check whether the problem also happens in the latest version first.
-- **Support for operating systems other than Windows.** We'll update this when the phone version (Android) is released.
+- **Support for operating systems other than Windows and Android.** There's no version for iPhone.
 - **Change behavior listed under "By design" in the known issues.** We chose it for a reason. We're still happy to hear your feedback.
 - **Help with getting, converting, or tagging song files.** HamonPlayer only plays the song files you have.
 - **Integrate with music streaming services.** HamonPlayer only plays the song files in your music folders.

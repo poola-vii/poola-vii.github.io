@@ -4,7 +4,7 @@ title: Changelog
 lang: en
 ---
 
-Dates are in Japan Standard Time. The Microsoft Store version and the setup.exe version share the same version numbers. This is the same as **Help** > **What's new** in the app, except for the dates: here each date is the release date, and in the app it's the date the version was built.
+Dates are in Japan Standard Time. The Microsoft Store version, the setup.exe version, and the phone version (Android) share the same version numbers. Entries that start with "Phone:" are changes to the phone version. This is the same as **Help** > **What's new** in the app, except for the dates: here each date is the release date, and in the app it's the date the version was built.
 
 > **About version numbers.** Versions 0.x were used during development before release. The first released version is **1.0.2** (1.0.0 and 1.0.1 were not released). The beta status is shown on the download pages and in this document, not in the version number.
 
@@ -15,6 +15,16 @@ Dates are in Japan Standard Time. The Microsoft Store version and the setup.exe 
   Don't write a date on the line of a version that was not released (tools/make-installer.ps1 treats the top version with a date as the released version. backlog T138).
   Add phone version changes with "Phone:" after the phone version is released.
 -->
+
+---
+
+## 1.0.7 — Not yet released (the date is added on release)
+
+The first released version of the phone version (Android) (public beta).
+
+- Phone: The phone version (Android) is now available (public beta). You can sync your top songs from the PC to your phone over your home Wi-Fi. What you play on the phone is added to the play data on the PC at the next sync. To find where to get it, see "Official download sources" in "Terms and licenses" in Help.
+- Phone: Added "Send log" to Help. When you contact us, you can send the phone's activity record (log) by email or another app.
+- "How to use" and "Terms and licenses" in Help now cover the phone version: how to install it, the information it handles, and the licenses of the software it includes.
 
 ---
 

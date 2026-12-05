@@ -3,7 +3,7 @@ layout: page
 title: 利用条件
 ---
 
-**制定: 2026-11-22 / 対象: HamonPlayer 1.0.6（Windows 版。Microsoft Store 版・setup.exe 版）**
+**制定: 2026-11-22 / 改定: 2026-12-05（スマホ版（Android）を足した） / 対象: HamonPlayer 1.0.7（Windows 版: Microsoft Store 版・setup.exe 版。スマホ版: Android）**
 
 > **この文書は、弁護士などの専門家の確認を受けていません。** 個人が無償で配るソフトウェアの条件として、自分で用意したものです。
 
@@ -32,7 +32,7 @@ HamonPlayer（以下「本ソフトウェア」）は、`poola-vii`（日本在�
 
 ## 4. 再配布
 
-本ソフトウェアの公式な入手先は、Microsoft Store と <https://github.com/poola-vii/HamonPlayer-releases> です。**最新の版がどれかは、公式サイト（<https://poola-vii.github.io/hamonplayer/>）で確かめてください。**
+本ソフトウェアの公式な入手先は、Microsoft Store と <https://github.com/poola-vii/HamonPlayer-releases> です（スマホ版は後者だけです）。**最新の版がどれかは、公式サイト（<https://poola-vii.github.io/hamonplayer/>）で確かめてください。**
 
 **ほかの人に紹介するときは、ファイルを渡すのではなく、公式な入手先を教えてください。** 公式な入手先から入れれば、受け取る人は本物かどうかを確かめられ、新しい版も手に入れられます。ファイルを渡すのは、公式な入手先を使えない場合の手段としてください。
 
@@ -80,7 +80,7 @@ Microsoft Store 版の入手と使用には、Microsoft Store の定めも適用
 
 ### Microsoft のソフトウェアについて
 
-本ソフトウェアには、Microsoft Corporation が提供する次のソフトウェアが含まれます。
+本ソフトウェアの Windows 版には、Microsoft Corporation が提供する次のソフトウェアが含まれます。
 
 - .NET のランタイムおよびライブラリ。.NET Library License（<https://dotnet.microsoft.com/dotnet_library_license.htm>）が適用されます。
 - Windows SDK の .NET 向けの部品（Microsoft.Windows.SDK.NET と WinRT.Runtime）。Microsoft Windows SDK のライセンス条項（<https://aka.ms/WinSDKLicenseURL>）が適用されます。
@@ -91,6 +91,10 @@ Microsoft Store 版の入手と使用には、Microsoft Store の定めも適用
 - これらを、リバースエンジニアリング、逆コンパイル、逆アセンブルしないこと（適用される法令がこれを明示的に認める範囲を除きます）。
 - これらを、上記のライセンスが禁ずる方法で使用、頒布しないこと。
 - 本ソフトウェアを §4 に従って再配布する場合は、**受け取る人にも、Microsoft とこれらのソフトウェアを本条と同等以上に保護する条件に同意してもらうこと。**
+
+### スマホ版に含まれるソフトウェアについて
+
+本ソフトウェアのスマホ版には、.NET for Android（MIT License）と、Google などが提供する Android の部品（AndroidX、Media3、Kotlin など。Apache License 2.0）が含まれます。これらの条件と権利の表示は、第三者ライセンスに掲げています。
 
 ## 8. サポート
 

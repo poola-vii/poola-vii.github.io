@@ -4,7 +4,7 @@ title: Terms of Use
 lang: en
 ---
 
-**Established: 2026-11-22 / Applies to: HamonPlayer 1.0.6 (Windows version; Microsoft Store version and setup.exe version)**
+**Established: 2026-11-22 / Revised: 2026-12-05 (added the phone version for Android) / Applies to: HamonPlayer 1.0.7 (Windows version: Microsoft Store version and setup.exe version; phone version: Android)**
 
 > **This is a reference translation.** The Japanese version of these Terms of Use is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§13).
 
@@ -14,7 +14,7 @@ HamonPlayer (the "Software") is provided by `poola-vii` (an individual living in
 
 ## 1. License
 
-Subject to these Terms of Use, we grant you a **free, non-exclusive** license to use the Software. You may use it for personal or business purposes, on any number of PCs.
+Subject to these Terms of Use, we grant you a **free, non-exclusive** license to use the Software. You may use it for personal or business purposes, on any number of devices.
 
 This license lets you use the Software. **It doesn't transfer any rights in the Software to you.**
 
@@ -37,7 +37,7 @@ You must not:
 
 ## 4. Redistribution
 
-The official download sources for the Software are the Microsoft Store and https://github.com/poola-vii/HamonPlayer-releases. **Check the official site (https://poola-vii.github.io/hamonplayer/) to see which version is the latest.**
+The official download sources for the Software are the Microsoft Store and https://github.com/poola-vii/HamonPlayer-releases (only the latter for the phone version). **Check the official site (https://poola-vii.github.io/hamonplayer/) to see which version is the latest.**
 
 **When you recommend the Software to others, tell them where to get it instead of giving them the file.** When people get it from an official source, they can be sure it's genuine, and they can get new versions. Give them the file only if they can't use an official source.
 
@@ -85,7 +85,7 @@ The Software includes software made by third parties. That software is subject t
 
 ### About Microsoft software
 
-The Software includes the following software provided by Microsoft Corporation:
+The Windows version of the Software includes the following software provided by Microsoft Corporation:
 
 - The .NET runtime and libraries. They're subject to the .NET Library License (https://dotnet.microsoft.com/dotnet_library_license.htm).
 - Windows SDK components for .NET (Microsoft.Windows.SDK.NET and WinRT.Runtime). They're subject to the Microsoft Windows SDK license terms (https://aka.ms/WinSDKLicenseURL).
@@ -96,6 +96,10 @@ You agree to the following regarding them:
 - You won't reverse engineer, decompile, or disassemble them, except to the extent that applicable law expressly permits it.
 - You won't use or distribute them in any way the licenses above prohibit.
 - If you redistribute the Software under §4, **you must have recipients agree to terms that protect Microsoft and this software at least as much as this section does.**
+
+### About software in the phone version
+
+The phone version of the Software includes .NET for Android (MIT License) and Android components provided by Google and others (such as AndroidX, Media3, and Kotlin; Apache License 2.0). Their terms and copyright notices are in the Third-Party Notices.
 
 ## 8. Support
 
