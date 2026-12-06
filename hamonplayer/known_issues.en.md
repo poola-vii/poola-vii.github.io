@@ -18,7 +18,7 @@ If you do nothing, every song comes back after about the same number of songs. W
 
 ### No main window
 
-When HamonPlayer starts, it only shows an icon in the system tray. You start everything by clicking the icon and using its menus. Windows sometimes puts the icons of new apps in a hidden list. Open the "^" in the system tray to find it, and drag it to the taskbar to always show it.
+When HamonPlayer starts, it doesn't open a main window. You start everything by clicking its icon in the system tray and using its menus. Windows sometimes puts the icons of new apps in a hidden list. Open the "^" in the system tray to find it, and drag it to the taskbar to always show it.
 
 ### No notification pop-ups
 

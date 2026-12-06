@@ -16,7 +16,7 @@ HamonPlayer is for people who have thousands of songs on their PC and like to le
 
 ## What it does
 
-- **Keeps playing while you leave it alone** — Choose your music folders, and HamonPlayer keeps playing without anything else from you. It has no main window. It only shows an icon in the system tray (near the clock on the taskbar).
+- **Keeps playing while you leave it alone** — Choose your music folders, and HamonPlayer keeps playing without anything else from you. It has no main window. It only shows an icon in the system tray (near the clock on the taskbar) and a small label with the song name, which you can turn off in Settings.
 - **Songs you skip come back less often** — If you do nothing, every song comes back after about the same number of songs. When you skip a song, it takes longer before it plays again. Nothing is deleted, so if you change your mind, it will play again. If you skip only the songs you don't want to hear, you'll hear more of the songs you like over time. When you like what you hear, select **Like**, and the song comes back sooner.
 - **Stays out of the way of other apps** — When another app plays sound, HamonPlayer pauses. When the other app is quiet again, it plays again. You don't need to pause it yourself for a meeting or a video. It doesn't show notification pop-ups either.
 - **Search and add to the queue** — Type part of a song name or an artist, and add songs to play after the current one. You can find the songs you just played in History.
