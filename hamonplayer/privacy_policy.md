@@ -3,7 +3,7 @@ layout: page
 title: プライバシーポリシー
 ---
 
-**制定: 2026-11-22 / 改定: 2026-12-05（スマホ版（Android）を足した） / 対象: HamonPlayer 1.0.7（Windows 版: Microsoft Store 版・setup.exe 版。スマホ版: Android）**
+**制定: 2026-11-22 / 改定: 2026-12-05（スマホ版（Android）を足した） / 対象: HamonPlayer 1.0.12（Windows 版: Microsoft Store 版・setup.exe 版。スマホ版: Android）**
 
 > **専門家の確認は受けていません。**
 >

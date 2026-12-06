@@ -4,7 +4,7 @@ title: Support
 lang: en
 ---
 
-This applies to HamonPlayer 1.0.7 (public beta). It covers both the PC version (Windows) and the phone version (Android).
+This applies to HamonPlayer 1.0.12 (public beta). It covers both the PC version (Windows) and the phone version (Android).
 
 ## How to contact us
 
@@ -42,7 +42,7 @@ If we find a post that includes any of these, we may edit or delete it.
 With these three things, we can usually look into the problem:
 
 - **What you did and what happened.** Step by step, if you can, and when it happened.
-- **The HamonPlayer version.** Right-click the icon and open **Help**. The version is on the last line (for example, `HamonPlayer 1.0.7`). Also tell us whether you use the Microsoft Store version or the setup.exe version. For the phone version, the version is at the bottom of the **Help** screen (tap ⋮ at the top right).
+- **The HamonPlayer version.** Right-click the icon and open **Help**. The version is on the last line (for example, `HamonPlayer 1.0.12`). Also tell us whether you use the Microsoft Store version or the setup.exe version. For the phone version, the version is at the bottom of the **Help** screen (tap ⋮ at the top right).
 - **The Windows version.** Edition, Version, and OS build, under Settings > System > About. For the phone version, also tell us the phone model and the Android version (search for "Android version" in the phone's **Settings**).
 
 If the icon is red, it also helps to know the message you see when you point at the icon. If we need the log to look into the problem, see [How to collect logs](log_collection.en.md).

@@ -18,6 +18,50 @@ Dates are in Japan Standard Time. The Microsoft Store version, the setup.exe ver
 
 ---
 
+## 1.0.12 — Not released yet (the date goes in on the release day)
+
+- In Help, "Terms and licenses" now shows this version as the version it applies to.
+
+---
+
+## 1.0.11 — Not released
+
+**This version was not released.** Its changes are included in 1.0.12.
+
+- B is now the way the song name is always shown. To turn it on or off, use "Always show the song name" on the General tab in Settings (on at first). Experiments is gone from the right-click menu.
+- The song name at the top left of the video window no longer shifts when you point at the window and move away.
+- When videos fill the monitor, the label with the song name for songs with no video could be cut off at the bottom. This is fixed.
+
+---
+
+## 1.0.10 — Not released
+
+**This version was not released.** Its changes are included in 1.0.12.
+
+- You can now try ways to see the song that is playing without moving the mouse: in the right-click menu, choose Experiments, then Always show the song name. For songs with video, the song name stays at the top left of the video window. For songs with no video, a small label shows where the video window goes or next to the tray icon. B is chosen for now. To see the song name only when you point at it, as before, choose "As now" (once one is chosen, the others and Experiments will be removed).
+- In Settings, on the Play schedule tab, the chosen days are now filled blue on start rows and have a thick orange border on stop rows. This item is gone from Experiments.
+
+---
+
+## 1.0.9 — Not released
+
+**This version was not released.** Its changes are included in 1.0.12.
+
+- In Settings, on the Play schedule tab, added "Choose days for each row". When it is off, the day buttons are hidden and each row runs every day. If you have already chosen days, it starts turned on.
+- Fixed the tooltip sometimes listing the same app twice among the apps that auto-pause ignores. With two or more apps, it now says "they" instead of "it".
+- Japanese only: the Phone sync tab, the phone, and the manual now use a clearer word for the PC address. Nothing changes in English.
+
+---
+
+## 1.0.8 — Not released
+
+**This version was not released.** Its changes are included in 1.0.12.
+
+- A song you queue from Search no longer keeps coming round every few songs afterwards (for example, when you queue a song you have just heard). Each time you queue a song, it comes round a little sooner.
+- In Settings, on the Play schedule tab, the day buttons can now look different on start rows and stop rows. Under Experiments in the right-click menu, you can switch between the designs to compare them (once one is chosen, the others and Experiments will be removed).
+
+---
+
 ## 1.0.7 — 2026-12-06
 
 The first released version of the phone version (Android) (public beta).

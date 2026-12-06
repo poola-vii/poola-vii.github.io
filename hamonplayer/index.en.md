@@ -70,11 +70,12 @@ Search for "HamonPlayer" in the Microsoft Store and install it. The Store keeps 
 After you download it, check that it's the same as the one on the distribution site. Run the following in PowerShell, and check that the value matches the table below.
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.7-setup.exe -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.12-setup.exe -Algorithm SHA256
 ```
 
 | Version | File | SHA-256 |
 |:---|:---|:---|
+| 1.0.12 | `HamonPlayer-1.0.12-setup.exe` | `1EAB4210E0A627D1833E9677DB7E3956D2CFBA212F66CE133F8775B65D8F7356` |
 | 1.0.7 | `HamonPlayer-1.0.7-setup.exe` | `ADF336F82B545EF02BD2E720350FB4F4FEB27E34DB0F514315425EA955EE0CB7` |
 | 1.0.6 | `HamonPlayer-1.0.6-setup.exe` | `B13E9AE54B14B9D6CCC3D48A63316C542DA2007DB187FEB2DD5E78C8B86C77A9` |
 | 1.0.2 | `HamonPlayer-1.0.2-setup.exe` | `AC548EF931FF6A26CFA28D73B258DEC960C257FD9E5BD94D9E014228526F2D21` |
@@ -104,11 +105,12 @@ You can turn **Allow from this source** off again after installing. Turn it on a
 If you download it on a PC, run the following in PowerShell and check that the value shown matches the table below.
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.7.apk -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.12.apk -Algorithm SHA256
 ```
 
 | Version | File | SHA-256 |
 |:---|:---|:---|
+| 1.0.12 | `HamonPlayer-1.0.12.apk` | `3BB7B6FD2939D18C2451BE298D83B4D3B60D5723681490737938C3C246250A5B` |
 | 1.0.7 | `HamonPlayer-1.0.7.apk` | `1BA2A07562C9009FABD67C7AF68E1C34C4E82D7D04BDF3854F3A6FA43AC6BA95` |
 
 If the value doesn't match, don't use the file.

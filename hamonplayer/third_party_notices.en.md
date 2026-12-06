@@ -4,7 +4,7 @@ title: Third-Party Notices
 lang: en
 ---
 
-**Applies to: HamonPlayer 1.0.7 (Windows version: Microsoft Store version and setup.exe version; phone version: Android)**
+**Applies to: HamonPlayer 1.0.12 (Windows version: Microsoft Store version and setup.exe version; phone version: Android)**
 
 HamonPlayer includes the following third-party software. Each is subject to the terms set by its provider. The notices each license requires are below.
 

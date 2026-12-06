@@ -60,7 +60,7 @@ When you use HamonPlayer in English, the log is written in English too.
 The log alone often isn't enough, so please include the following. **With the first three, we can look into most problems.**
 
 - **What you did and what happened.** If you can, list the steps in order, and tell us when it happened.
-- **The HamonPlayer version.** Right-click the icon and open **Help**. The version is on the last line (for example, `HamonPlayer 1.0.7`). Also tell us whether it's the Microsoft Store version or the setup.exe version.
+- **The HamonPlayer version.** Right-click the icon and open **Help**. The version is on the last line (for example, `HamonPlayer 1.0.12`). Also tell us whether it's the Microsoft Store version or the setup.exe version.
 - **The Windows version.** "Edition", "Version", and "OS build" in Settings > System > About.
 - If the icon is red, the message you see when you point at the icon.
 - If a song doesn't play, the format of that song file (its extension, such as mp3 or m4a).
@@ -83,7 +83,7 @@ The phone version also writes its activity record to one file per month. The fil
 Please also tell us:
 
 - **What you did, and what happened.** If you can, list the steps in order, and the time it happened.
-- **The HamonPlayer version.** It's at the bottom of the **Help** screen (tap ⋮) (for example, `HamonPlayer 1.0.7`). Also the version of the PC version.
+- **The HamonPlayer version.** It's at the bottom of the **Help** screen (tap ⋮) (for example, `HamonPlayer 1.0.12`). Also the version of the PC version.
 - **The phone model and the Android version.** Search for "Android version" in the phone's **Settings**.
 - If the phone showed a message, what it said.
 
