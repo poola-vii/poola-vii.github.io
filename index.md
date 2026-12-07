@@ -3,9 +3,9 @@ layout: page
 title: poola-vii
 ---
 
-Windows 向けの小さな常駐ユーティリティを、個人で作って無償で配っています（HamonPlayer には、PC 版といっしょに使うスマホ版（Android）もあります）。このサイトは、正規の入手先・サポート窓口・利用条件・プライバシーの入口です。
+Windows 向けの小さな常駐ユーティリティを、個人で作って無償で配っています（HamonPlayer には、PC 版といっしょに使うスマホ版（Android）もあります）。Android のアプリ「ねぇチャッピー」も配っています。このサイトは、正規の入手先・サポート窓口・利用条件・プライバシーの入口です。
 
-English: [TwoTile](twotile/index.en.md) · [Nintimer](nintimer/index.en.md) · [HamonPlayer](hamonplayer/index.en.md)
+English: [TwoTile](twotile/index.en.md) · [Nintimer](nintimer/index.en.md) · [HamonPlayer](hamonplayer/index.en.md) · [NeeChappy](https://github.com/poola-vii/NeeChappy/blob/main/README.en.md)
 
 > **TwoTile・Nintimer・HamonPlayer を、無料の公開βとして公開しています。** 気づいたことがあれば、問い合わせ窓口からお知らせください。
 
@@ -15,7 +15,7 @@ English: [TwoTile](twotile/index.en.md) · [Nintimer](nintimer/index.en.md) · [
 |---|---|
 | 公開者 | `poola-vii`（日本在住の個人） |
 | 立場 | 法人ではありません。個人が余暇に作って無償で配っているものです |
-| ソースコード | **非公開**です。配るのは実行できる形（Microsoft Store 版と、ポータブル版か setup.exe 版。HamonPlayer のスマホ版は APK）だけです |
+| ソースコード | TwoTile・Nintimer・HamonPlayer は**非公開**です。配るのは実行できる形（Microsoft Store 版と、ポータブル版か setup.exe 版。HamonPlayer のスマホ版は APK）だけです。ねぇチャッピーは、オープンソースのアプリを変えて作ったもので、ソースも GitHub で公開しています |
 
 Microsoft Store の掲載ページには、Microsoft の定めにより本人の氏名が表示されます。
 
@@ -39,6 +39,14 @@ Microsoft Store の掲載ページには、Microsoft の定めにより本人の
 
 [HamonPlayer について](hamonplayer/)
 
+### [ねぇチャッピー](https://github.com/poola-vii/NeeChappy) — Android（無料）
+
+「ねえチャッピー」と呼びかけると、ChatGPT のアプリの音声モードを開く Android アプリです。呼びかけの聞き取りはスマホの中で行い、音声を外へ送りません。Huixiaqing Liu さんの GPTWake（Apache-2.0）を変えて作りました。**OpenAI とは関係のない、個人が作ったソフトです。**
+
+画面が点いていて、ロックが外れているときだけ使えます。入れる前に、README の「先に知っておいてほしいこと」を読んでください。
+
+[ねぇチャッピーについて（GitHub）](https://github.com/poola-vii/NeeChappy)
+
 ## 入手先
 
 どれも無償です。
@@ -47,13 +55,16 @@ Microsoft Store の掲載ページには、Microsoft の定めにより本人の
 - **ポータブル版（TwoTile・Nintimer）** — Store が使えない PC 向けです。インストールは要りません。**署名を付けていないため、初回起動時に警告が出ます。** GitHub Releases から配り、本物か確かめられるよう SHA-256 を載せます。
 - **setup.exe 版（HamonPlayer）** — Store が使えない PC 向けです。インストールして使います（管理者の権限は要りません）。**署名を付けていないため、初めて実行するときに警告が出ます。** GitHub Releases から配り、本物か確かめられるよう SHA-256 を載せます。
 - **スマホ版（HamonPlayer。Android）** — PC 版といっしょに使うアプリです。Google Play にはありません。GitHub Releases から APK を配り、本物か確かめられるよう SHA-256 を載せます。入れるときに、ブラウザなどに「この提供元のアプリを許可」を入れる必要があります。
+- **ねぇチャッピー（Android）** — Google Play にはありません。[GitHub Releases](https://github.com/poola-vii/NeeChappy/releases) から APK を配り、本物か確かめられるよう SHA-256 を載せます。入れるときに、ブラウザなどに「この提供元のアプリを許可」を入れる必要があります。
 
 ## サポート
 
-窓口は <https://github.com/poola-vii/support> で、ここで配るソフト全体で共通です。投稿には GitHub のアカウントが要ります（無料で作れます）。どのソフトのことか分かるように書いてください。**TwoTile と HamonPlayer** については、GitHub のアカウントがない方向けに、メール（`poola.vii.support@gmail.com`）でも受け付けます。
+窓口は <https://github.com/poola-vii/support> で、TwoTile・Nintimer・HamonPlayer で共通です。投稿には GitHub のアカウントが要ります（無料で作れます）。どのソフトのことか分かるように書いてください。**TwoTile と HamonPlayer** については、GitHub のアカウントがない方向けに、メール（`poola.vii.support@gmail.com`）でも受け付けます。
 
 - 不具合の報告・使い方の質問・要望 — 上のリポジトリの Issues から、用意したフォームを選んでください
 - 脆弱性の報告 — 同じリポジトリの Security タブから Private Vulnerability Reporting で送ってください。**公開の Issue には書かないでください**
+
+**ねぇチャッピー**の問い合わせや不具合の報告は、[ねぇチャッピーのリポジトリの Issue](https://github.com/poola-vii/NeeChappy/issues) で受けます。できる範囲で応えますが、返事も直すことも約束できません。
 
 ## 文書
 
@@ -69,4 +80,6 @@ Microsoft Store の掲載ページには、Microsoft の定めにより本人の
 - [HamonPlayer のプライバシーポリシー](hamonplayer/privacy_policy.md)
 - [HamonPlayer の第三者ライセンス](hamonplayer/third_party_notices.md)
 - [HamonPlayer の既知の問題](hamonplayer/known_issues.md)
+- [ねぇチャッピーのプライバシー（README の節）](https://github.com/poola-vii/NeeChappy#プライバシー)
+- [ねぇチャッピーのライセンス（README の節）](https://github.com/poola-vii/NeeChappy#元のアプリとライセンス)
 - [このサイトのプライバシーについて](privacy.md)
