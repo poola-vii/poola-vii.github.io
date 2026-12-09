@@ -3,7 +3,7 @@ layout: page
 title: 利用条件
 ---
 
-**制定: 2026-10-27 / 改定: 2026-11-12（公式な入手先に Vector を加えた） / 対象: Nintimer 1.0.3（Microsoft Store 版・ポータブル版）**
+**制定: 2026-10-27 / 改定: 2026-11-12（公式な入手先に Vector を加えた）、2026-12-09（Vector の作品の説明ページの URL を加えた） / 対象: Nintimer 1.0.3（Microsoft Store 版・ポータブル版）**
 
 > **この文書は、弁護士などの専門家の確認を受けていません。** 個人が無償で配るソフトウェアの条件として、自分で用意したものです。
 
@@ -32,7 +32,7 @@ Nintimer（以下「本ソフトウェア」）は、`poola-vii`（日本在住�
 
 ## 4. 再配布
 
-本ソフトウェアの公式な入手先は、Microsoft Store、https://github.com/poola-vii/Nintimer-releases 、Vector です。<!-- TODO: Vector の作品の説明ページの URL を「Vector（URL）」の形で入れる（申請のあとに business から届く。ADR-0017） -->Vector に置くのは一部の版なので、Vector の版が最新とは限りません。**最新の版がどれかは、公式サイト（<https://poola-vii.github.io/nintimer/>）で確かめてください。**
+本ソフトウェアの公式な入手先は、Microsoft Store、https://github.com/poola-vii/Nintimer-releases 、Vector（<https://www.vector.co.jp/soft/winnt/personal/se529985.html>）です。Vector に置くのは一部の版なので、Vector の版が最新とは限りません。**最新の版がどれかは、公式サイト（<https://poola-vii.github.io/nintimer/>）で確かめてください。**
 
 **ほかの人に紹介するときは、ファイルを渡すのではなく、公式な入手先を教えてください。** 公式な入手先から入れれば、受け取る人は本物かどうかを確かめられ、新しい版も手に入れられます。ファイルを渡すのは、公式な入手先を使えない場合の手段としてください。
 

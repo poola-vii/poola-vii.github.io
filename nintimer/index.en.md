@@ -51,7 +51,7 @@ Search for "Nintimer" in the Microsoft Store and install it. The Store keeps it 
 **For PCs that can't use the Microsoft Store.** No installation is needed. Put `nintimer.exe` anywhere you like and run it.
 
 - Download: <https://github.com/poola-vii/Nintimer-releases/releases>
-- **It's also on Vector** (a Japanese site; the ZIP includes a description, the Terms of Use, the Privacy Policy, and the Third-Party Notices, all in Japanese). We put some of the versions on Vector, so **check this page to see which version is the latest.**<!-- TODO: Add the URL of the Vector description page at the start of the parentheses after "It's also on Vector" (business sends it after the application. ADR-0017) -->
+- **It's also on Vector** (<https://www.vector.co.jp/soft/winnt/personal/se529985.html>, a Japanese site; the ZIP includes a description, the Terms of Use, the Privacy Policy, and the Third-Party Notices, all in Japanese). We put some of the versions on Vector, so **check this page to see which version is the latest.**
 - When you recommend Nintimer to others, share this page instead of the file. If someone gives you the file, check that it's genuine with "Check the file you downloaded" below before you use it (the rules for sharing are in §4 of the [Terms of Use](terms.en.md)).
 
 **The portable version isn't signed.** Because of this:

@@ -4,7 +4,7 @@ title: Terms of Use
 lang: en
 ---
 
-**Established: 2026-10-27 / Revised: 2026-11-12 (added Vector as an official download source) / Applies to: Nintimer 1.0.3 (Microsoft Store version and portable version)**
+**Established: 2026-10-27 / Revised: 2026-11-12 (added Vector as an official download source), 2026-12-09 (added the URL of the Vector description page) / Applies to: Nintimer 1.0.3 (Microsoft Store version and portable version)**
 
 > **This is a reference translation.** The Japanese version of these Terms of Use is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§13).
 
@@ -37,7 +37,7 @@ You must not:
 
 ## 4. Redistribution
 
-The official download sources for the Software are the Microsoft Store, https://github.com/poola-vii/Nintimer-releases, and Vector. <!-- TODO: Add the URL of the Vector description page as "Vector (URL)" (business sends it after the application. ADR-0017) -->We put some of the versions on Vector, so the version on Vector may not be the latest. **Check the official site (https://poola-vii.github.io/nintimer/) to see which version is the latest.**
+The official download sources for the Software are the Microsoft Store, https://github.com/poola-vii/Nintimer-releases, and Vector (<https://www.vector.co.jp/soft/winnt/personal/se529985.html>). We put some of the versions on Vector, so the version on Vector may not be the latest. **Check the official site (https://poola-vii.github.io/nintimer/) to see which version is the latest.**
 
 **When you recommend the Software to others, tell them where to get it instead of giving them the file.** When people get it from an official source, they can be sure it's genuine, and they can get new versions. Give them the file only if they can't use an official source.
 

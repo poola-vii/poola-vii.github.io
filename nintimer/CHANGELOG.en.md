@@ -10,7 +10,7 @@ Dates are in Japan Standard Time. The Microsoft Store version and the portable v
 
 ---
 
-## 1.0.3 — Not yet released (the date is added on release)
+## 1.0.3 — 2026-12-09
 
 - You can now choose the timer's colors to match your slide template. In Settings, choose **Color**: Black, White, Navy, Dark green, or Dark red. Pick the one closest to your slide background, and the timer's box blends into your slides. With every color, you can tell waiting, timing, and overtime apart. The default is Black, the same as before.
 - In the **Terms, licenses, and download sources** window, clicking a URL now opens the page in your default browser. The window doesn't load pages inside it, and Nintimer itself doesn't connect to the internet.
