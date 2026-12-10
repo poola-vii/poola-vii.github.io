@@ -10,7 +10,7 @@ Dates are in Japan Standard Time. The Microsoft Store version and the portable v
 
 ---
 
-## 1.0.5 — Not yet released (the date is added on release)
+## 1.0.5 — 2026-12-11
 
 - When you use start and end times, you can now choose what the timer's number shows: **Time left**, **Time elapsed**, or **Current time**. In Settings, choose **Show**. The default is **Time left**, so you don't have to remember the end time and work out how many minutes are left.
 - The number is already running before the start time. **Time left** and **Time elapsed** show the time until the start with a minus sign, such as `-02:00`. From the start time, **Time left** counts down to the end, and **Time elapsed** counts up from the start. After the end time, **Time left** counts the overtime with a plus sign, such as `+03:05`.
