@@ -4,7 +4,7 @@ title: Third-Party Notices
 lang: en
 ---
 
-**Applies to: Nintimer 1.0.3 (Microsoft Store version and portable version)**
+**Applies to: Nintimer 1.0.5 (Microsoft Store version and portable version)**
 
 Nintimer includes the following third-party software. It's subject to the terms set by its provider. The notices its license requires are below.
 

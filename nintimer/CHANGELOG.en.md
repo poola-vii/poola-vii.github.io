@@ -6,7 +6,16 @@ lang: en
 
 Dates are in Japan Standard Time. The Microsoft Store version and the portable version share the same version numbers.
 
-> **About version numbers.** Versions 0.x were used during development before release. **1.0.2** is the first released version (1.0.0 and 1.0.1 were not released). The beta status is shown on the download pages and in this document, not in the version number.
+> **About version numbers.** Versions 0.x were used during development before release. **1.0.2** is the first released version (1.0.0 and 1.0.1 were not released). 1.0.4 was not released either; its changes are included in 1.0.5. The beta status is shown on the download pages and in this document, not in the version number.
+
+---
+
+## 1.0.5 — Not yet released (the date is added on release)
+
+- When you use start and end times, you can now choose what the timer's number shows: **Time left**, **Time elapsed**, or **Current time**. In Settings, choose **Show**. The default is **Time left**, so you don't have to remember the end time and work out how many minutes are left.
+- The number is already running before the start time. **Time left** and **Time elapsed** show the time until the start with a minus sign, such as `-02:00`. From the start time, **Time left** counts down to the end, and **Time elapsed** counts up from the start. After the end time, **Time left** counts the overtime with a plus sign, such as `+03:05`.
+- The colors and the bar change as before (with the default colors: gray before the start, white during the time slot, and red when time is up).
+- **When you update from 1.0.3 or earlier, the number shows the time left at first.** To keep showing the current time, choose **Current time** under **Show** in Settings.
 
 ---
 

@@ -4,7 +4,7 @@ title: Support
 lang: en
 ---
 
-This applies to Nintimer 1.0.3 (public beta).
+This applies to Nintimer 1.0.5 (public beta).
 
 ## How to contact us
 
@@ -41,7 +41,7 @@ If we find a post that includes any of these, we may edit or delete it.
 With these three things, we can usually look into the problem:
 
 - **What you did and what happened.** Step by step, if you can. Also tell us which presentation app you used, and whether a full-screen slide show was running.
-- **The Nintimer version.** It's at the top of the menu that opens when you right-click the timer or the system tray icon (for example, `Nintimer v1.0.3`). Also tell us whether you use the Microsoft Store version or the portable version.
+- **The Nintimer version.** It's at the top of the menu that opens when you right-click the timer or the system tray icon (for example, `Nintimer v1.0.5`). Also tell us whether you use the Microsoft Store version or the portable version.
 - **The Windows version.** Edition, Version, and OS build, under Settings > System > About.
 
 It also helps to know how many displays you use, and the resolution and scale of each (Settings > System > Display).

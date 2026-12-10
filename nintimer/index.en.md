@@ -19,7 +19,7 @@ You can use it even where you can't use a presenter view (such as PowerPoint's P
 ## What it does
 
 - **Stays out of your way** — It's small and semi-transparent, and it doesn't beep or flash when time is up. It shows only the time, colors, and a thin bar, with no words like "Waiting."
-- **No need to start it for a fixed time slot** — In Settings, enter start and end times, such as 13:00 to 13:30, and select **OK**. At 13:00, it starts timing on its own, even if you restart Nintimer or the date changes. The number shows the current time, and the thin bar shows how much time is left. Set it up the day before or during the break, and you won't forget to start it when your talk begins.
+- **No need to start it for a fixed time slot** — In Settings, enter start and end times, such as 13:00 to 13:30, and select **OK**. At 13:00, it starts timing on its own, even if you restart Nintimer or the date changes. By default, the number shows the time left. Before the start, it shows the time until the start with a minus sign, such as `-02:00`; from the start, it counts down to the end; and after the end time, it counts the overtime with a plus sign, such as `+03:05` (in Settings, under **Show**, you can choose Time elapsed or Current time instead). Set it up the day before or during the break, and you won't forget to start it when your talk begins.
 - **Leaves your slide keys alone** — It doesn't take the keyboard focus, so your keys for moving between slides still go to your presentation app. You can control the timer with just your mouse.
 - **Works during a full-screen slide show** — Right-click the timer to start, pause, or open Settings. If it gets in the way, drag it somewhere else.
 - **For talks that don't go as planned** — With a time limit or counting up, if something goes wrong, right-click and select **Pause**, and then **Resume** to continue from where you paused (the paused time isn't counted). If your presentation didn't actually start, select **Pause**, and then **Start over** to time again from zero. When you finish, select **Pause**, and the value at that moment stays on screen.
@@ -69,6 +69,7 @@ Get-FileHash .\nintimer.exe -Algorithm SHA256
 
 | Version | File | SHA-256 |
 |:---|:---|:---|
+| 1.0.5 | `nintimer.exe` | `C694D92958CE1BB9376A0AE9AD49924AE22A6DAAE5C3E5EF04759066C2AFCFE1` |
 | 1.0.3 | `nintimer.exe` | `91D23573E0F7E8D08233C27F0653198FEDD2B1809CE3258E4B4F9EA67ABDAD15` |
 | 1.0.2 | `nintimer.exe` | `3F7E2B989F3152F4D3A04B69D8A599276F0DD6D770E19767D4CD9E17AC297C1B` |
 

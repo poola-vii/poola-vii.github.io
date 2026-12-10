@@ -4,7 +4,7 @@ title: Privacy Policy
 lang: en
 ---
 
-**Established: 2026-10-29 / Revised: 2026-11-16 (URLs in the "Terms, licenses, and download sources" window now open in your default browser; added colors to the settings) / Applies to: Nintimer 1.0.3 (Microsoft Store version and portable version)**
+**Established: 2026-10-29 / Revised: 2026-12-02 (added a setting for what the number shows when you use start and end times) / Applies to: Nintimer 1.0.5 (Microsoft Store version and portable version)**
 
 > **This is a reference translation.** The [Japanese version](privacy_policy.md) of this Privacy Policy is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§9).
 
@@ -38,7 +38,7 @@ To work, the Software handles the following information **only on your PC**. **I
 | Information | Purpose | Where it's kept |
 |:---|:---|:---|
 | The timer's state (values while timing or stopped) | To show the timer | In memory only. It's gone when the app closes |
-| Your settings (timer mode, time limit, start and end times, display size, progress bar position and direction, colors, display language, timer position) | To restore them the next time you start the app | The settings file in §3 below |
+| Your settings (timer mode, time limit, start and end times, what the number shows when you use start and end times, display size, progress bar position and direction, colors, display language, timer position) | To restore them the next time you start the app | The settings file in §3 below |
 | A record of when the timer's position was corrected automatically (the position before and after, and the positions and sizes of the displays at that time) | To investigate problems | The log file in §3 below |
 | The ID numbers of the apps' windows you used most recently (window and process numbers, up to 8) | To give keyboard input back to your slide show or other app after you use the timer's menu, Settings, or other windows | In memory only. It's gone when the app closes |
 | A record of when keyboard input was given back (the ID number of the window it was given back to, the ID number of the window that has keyboard input afterward, and whether it succeeded) | To investigate problems | The log file in §3 below |
