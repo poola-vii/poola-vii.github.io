@@ -4,7 +4,7 @@ title: Terms of Use
 lang: en
 ---
 
-**Established: 2026-09-18 / Revised: 2026-09-20 (product renamed to TwoTile), 2026-10-12 (added Vector as an official download source), 2026-10-21 (changed the Vector link to the software's description page), 2026-10-26 (added this English reference translation) / Applies to: TwoTile 1.0.9 (Microsoft Store version and portable version)**
+**Established: 2026-09-18 / Revised: 2026-09-20 (product renamed to TwoTile), 2026-10-12 (added Vector as an official download source), 2026-10-21 (changed the Vector link to the software's description page), 2026-10-26 (added this English reference translation), 2026-12-12 (removed the requirement to include documents when you distribute the Software) / Applies to: TwoTile 1.0.10 (Microsoft Store version and portable version)**
 
 > **This is a reference translation.** The [Japanese version](terms.md) of these Terms of Use is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§13).
 
@@ -54,9 +54,8 @@ This permission comes from us. Follow the rules of your workplace or other organ
 Whether or not you need our permission, when you distribute the Software, you must do the following, so that recipients can learn the official download sources and these Terms of Use:
 
 - Distribute it exactly as you got it, without modification
-- Include these Terms of Use, the [Privacy Policy](privacy_policy.en.md), and the [Third-Party Notices](third_party_notices.en.md)
 - Show the official download sources
-- Have recipients agree to these Terms of Use (including the disclaimer of warranties in §5 and the limitation of liability in §6)
+- Have recipients agree to these Terms of Use, including the disclaimer of warranties in §5 and the limitation of liability in §6 (recipients can also read these Terms of Use in the Software's Help)
 
 Getting and using the Microsoft Store version is also subject to the Microsoft Store's terms.
 

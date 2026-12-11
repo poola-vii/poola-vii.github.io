@@ -4,7 +4,7 @@ title: Third-Party Notices
 lang: en
 ---
 
-**Applies to: TwoTile 1.0.9 (Microsoft Store version and portable version)**
+**Applies to: TwoTile 1.0.10 (Microsoft Store version and portable version)**
 
 TwoTile includes the following third-party software. Each is subject to the terms set by its provider. The notices each license requires are shown below.
 

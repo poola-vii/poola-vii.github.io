@@ -4,7 +4,7 @@ title: Privacy Policy
 lang: en
 ---
 
-**Established: 2026-09-18 / Revised: 2026-09-20 (product renamed to TwoTile), 2026-09-26 (added the documents bundled in Help), 2026-10-06 (settings backups limited to the 10 newest), 2026-10-12 (added Vector and the email contact), 2026-10-26 (added this English reference translation) / Applies to: TwoTile 1.0.9 (Microsoft Store version and portable version)**
+**Established: 2026-09-18 / Revised: 2026-09-20 (product renamed to TwoTile), 2026-09-26 (added the documents bundled in Help), 2026-10-06 (settings backups limited to the 10 newest), 2026-10-12 (added Vector and the email contact), 2026-10-26 (added this English reference translation), 2026-12-12 (URLs in Help now open in your default browser) / Applies to: TwoTile 1.0.10 (Microsoft Store version and portable version)**
 
 > **This is a reference translation.** The [Japanese version](privacy_policy.md) of this Privacy Policy is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§9).
 
@@ -63,7 +63,7 @@ When you stop using the Software:
 
 ## 4. Third-party software
 
-The Software uses **Microsoft Edge WebView2** to show Help. It shows only the documents bundled with the Software (the user manual, the Terms of Use, the Third-Party Notices, and the official download sources), and **never opens web pages**. Links in the documents don't open when selected; URLs are shown as text.
+The Software uses **Microsoft Edge WebView2** to show Help. It shows only the documents bundled with the Software (the user manual, the Terms of Use, the Third-Party Notices, and the official download sources), and **never loads web pages inside the Help window**. When you select a URL that starts with `https://` in the documents, the Software passes it to your default browser, and the page opens there. The Software sends no information. Your browser communicates with the page, and how information is handled is governed by your browser's and that page's terms.
 
 WebView2 creates data it needs to work in `%LOCALAPPDATA%\TwoTile\WebView2`. How WebView2 itself handles information is governed by Microsoft's terms.
 

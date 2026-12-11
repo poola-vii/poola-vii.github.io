@@ -4,9 +4,11 @@ title: Support
 lang: en
 ---
 
-As of TwoTile 1.0.9 (public beta).
+As of TwoTile 1.0.10 (public beta).
 
 ## How to contact us
+
+**Before you contact us**, you can read how to use TwoTile in its Help. Right-click the TwoTile icon in the system tray and choose **Help**. (If you don't see the icon, it's in the list that opens from the ^ button on the taskbar.)
 
 There are two contacts, shared by all software made by poola-vii. **We recommend the first one, <https://github.com/poola-vii/support>.** Whichever you use, **make it clear that your message is about TwoTile**.
 

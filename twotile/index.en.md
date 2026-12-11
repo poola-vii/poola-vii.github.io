@@ -18,13 +18,13 @@ The author originally wrote it for personal use and **has used it every day, at 
 
 Most of the time, only the top two windows really need to be visible: **one you refer to, and one you work in.** TwoTile was built on that idea, and that's where its name comes from. It lines up those two windows side by side, filling the screen.
 
-When you work from instructions, you can switch to 3x1 or 2x2. You can give a fixed width to windows that don't work without one, and leave out windows you don't want touched. **The exceptions are there when you need them, so most of the time you don't have to think about it.**
+When you work from instructions, you can switch to 3x1 or 2x2 in Settings. You can give a fixed width to windows that don't work without one, and leave out windows you don't want touched. **The exceptions are there when you need them, so most of the time you don't have to think about it.**
 
 ## What it does
 
 - **No setup needed**: The grid is chosen from your screen size. Install it and forget it.
 - **Respects where you put things**: Each window goes to the cell nearest to where it is now. TwoTile never pushes windows to the edges.
-- **Change the grid**: Switch to 3x1, 2x2, and other grids to fit what you're doing.
+- **Change the grid**: Switch to 3x1, 2x2, and other grids in Settings to fit what you're doing.
 - **Set exceptions**: Leave out windows you don't want arranged, and give a fixed width to windows that need one.
 - **Pause anytime**: Stop it anytime from the system tray.
 
@@ -84,6 +84,7 @@ Get-FileHash .\TwoTile.exe -Algorithm SHA256
 
 | Version | File | SHA-256 |
 |:---|:---|:---|
+| 1.0.10 | `TwoTile.exe` | `CCB3251BE2CD5346331F709B9F6B70DB603E99A0A27BAA0CFE6E933D2039B75D` |
 | 1.0.9 | `TwoTile.exe` | `3D04577B7AE37C7B7399EDC9DA6E9DF6197966B9DDC8FDBE12E13A755614C680` |
 | 1.0.6 | `TwoTile.exe` | `E7C1C65086C6B2AE1A3F1197C35ED00535A2614AE64AF0EF628A9AE8E83B63B9` |
 | 1.0.4 | `TwoTile.exe` | `1B061625589ED62FCBF638554DD6FAF7B2C8EC95C4281E9DC638F576A42EDEE1` |
