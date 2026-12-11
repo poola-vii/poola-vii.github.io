@@ -4,7 +4,7 @@ title: Privacy Policy
 lang: en
 ---
 
-**Established: 2026-11-22 / Revised: 2026-12-05 (added the phone version for Android) / Applies to: HamonPlayer 1.0.12 (Windows version: Microsoft Store version and setup.exe version; phone version: Android)**
+**Established: 2026-11-22 / Revised: 2026-12-05 (added the phone version for Android), 2026-12-11 (added Vector for distribution) / Applies to: HamonPlayer 1.0.15 (Windows version: Microsoft Store version and setup.exe version; phone version: Android)**
 
 > **This is a reference translation.** The [Japanese version](privacy_policy.md) of this Privacy Policy is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§10).
 
@@ -149,7 +149,7 @@ On your PC, **Connected phones** keeps the phone's model name and a hash of its 
 
 ## 6. Information on download sites and the support contact
 
-We use **GitHub** and the **Microsoft Store** to distribute the Software (only GitHub for the phone version), and **GitHub** and email for support. **Your use of these services is subject to the policies of their operators**, not ours.
+We use **GitHub**, the **Microsoft Store**, and **Vector** to distribute the Software (only GitHub for the phone version), and **GitHub** and email for support. **Your use of these services is subject to the policies of their operators**, not ours.
 
 - Anything posted to the support contact on GitHub (https://github.com/poola-vii/support) **can be read by anyone** on GitHub. Before you post, check that it doesn't include information you don't want to share. The log includes the locations of your music folders, which may include your Windows user name (the phone version's log also includes the locations of song files on your PC).
 - **We don't make public** what you send us by email or your email address. When we share what we found with other users, we make sure you can't be identified.

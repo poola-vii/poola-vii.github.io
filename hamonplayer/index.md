@@ -53,6 +53,7 @@ Microsoft Store で「HamonPlayer」を探して入れてください。更新�
 **Store が使えない PC 向けです。** `HamonPlayer-<版>-setup.exe` を実行して入れます。管理者の権限は要りません。
 
 - 入手先: <https://github.com/poola-vii/HamonPlayer-releases/releases>
+- **Vector にも置いています**（ZIP に説明・利用条件・プライバシーポリシー・第三者ライセンスを同梱）。Vector に置くのは一部の版なので、**最新の版がどれかは、このページで確かめてください。**<!-- TODO: 「Vector にも置いています」のあとの括弧の先頭に、作品の説明ページの URL を入れる（Vector で公開されて URL が開ける日に、business から届く） -->
 - ほかの人に紹介するときは、ファイルを渡すのではなく、このページを教えてください。ほかの人から受け取ったファイルは、下の「入手したファイルを確かめる」で本物かどうかを確かめてから使ってください（配り方の決まりは[利用条件](terms.md) §4）。
 
 **setup.exe 版には署名を付けていません。** そのため次のことが起きます。
@@ -69,17 +70,24 @@ Microsoft Store で「HamonPlayer」を探して入れてください。更新�
 ダウンロードしたら、配布元のものと同じか確かめてください。PowerShell で次を実行し、表示された値が下の表と同じであることを見ます。
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.12-setup.exe -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.15-setup.exe -Algorithm SHA256
 ```
 
 | 版 | ファイル | SHA-256 |
 |:---|:---|:---|
+| 1.0.15 | `HamonPlayer-1.0.15-setup.exe` | `337CCA9453AC49905C07BF006E2BEBE11287C783C0052D5190511088E5D118FC` |
 | 1.0.12 | `HamonPlayer-1.0.12-setup.exe` | `1EAB4210E0A627D1833E9677DB7E3956D2CFBA212F66CE133F8775B65D8F7356` |
 | 1.0.7 | `HamonPlayer-1.0.7-setup.exe` | `ADF336F82B545EF02BD2E720350FB4F4FEB27E34DB0F514315425EA955EE0CB7` |
 | 1.0.6 | `HamonPlayer-1.0.6-setup.exe` | `B13E9AE54B14B9D6CCC3D48A63316C542DA2007DB187FEB2DD5E78C8B86C77A9` |
 | 1.0.2 | `HamonPlayer-1.0.2-setup.exe` | `AC548EF931FF6A26CFA28D73B258DEC960C257FD9E5BD94D9E014228526F2D21` |
 
 値が違うときは使わないでください。
+
+Vector から入手した ZIP も、**展開した `HamonPlayer-<版>-setup.exe` を上の表と比べてください。** 照合の正は setup.exe の値です。ZIP そのものの値は、包みが配布元のものと同じかを確かめる補助です（Vector がファイル名を小文字にすることがあるため、版で引いてください）。
+
+| 版 | ファイル | SHA-256 |
+|:---|:---|:---|
+| 1.0.15 | `HamonPlayer_1.0.15.zip`（Vector） | `6D9F8ECED9C1DE4F2331C44D13136C0B4174D1D0C897868513AAB056BB1D9998` |
 
 ### スマホ版（Android）
 
@@ -104,11 +112,12 @@ Get-FileHash .\HamonPlayer-1.0.12-setup.exe -Algorithm SHA256
 PC で落としたときは、PowerShell で次を実行し、表示された値が下の表と同じであることを見ます。
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.12.apk -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.15.apk -Algorithm SHA256
 ```
 
 | 版 | ファイル | SHA-256 |
 |:---|:---|:---|
+| 1.0.15 | `HamonPlayer-1.0.15.apk` | `F0C7F59F242A75C382E4FAC590806F0C7CE96FE65973ACB2560CA141C3EC4125` |
 | 1.0.12 | `HamonPlayer-1.0.12.apk` | `3BB7B6FD2939D18C2451BE298D83B4D3B60D5723681490737938C3C246250A5B` |
 | 1.0.7 | `HamonPlayer-1.0.7.apk` | `1BA2A07562C9009FABD67C7AF68E1C34C4E82D7D04BDF3854F3A6FA43AC6BA95` |
 

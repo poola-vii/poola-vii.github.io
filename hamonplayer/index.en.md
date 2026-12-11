@@ -54,6 +54,7 @@ Search for "HamonPlayer" in the Microsoft Store and install it. The Store keeps 
 **For PCs that can't use the Microsoft Store.** Run `HamonPlayer-<version>-setup.exe` to install it. You don't need administrator rights.
 
 - Download: <https://github.com/poola-vii/HamonPlayer-releases/releases>
+- **It's also on Vector** (a Japanese site; the ZIP includes a description, the Terms of Use, the Privacy Policy, and the Third-Party Notices, all in Japanese). We put some of the versions on Vector, so **check this page to see which version is the latest.**<!-- TODO: Add the URL of the Vector description page at the start of the parentheses after "It's also on Vector" (business sends it on the day it's published on Vector and the URL opens) -->
 - When you recommend HamonPlayer to others, share this page instead of the file. If someone gives you the file, check that it's genuine with "Check the file you downloaded" below before you use it (the rules for sharing are in §4 of the [Terms of Use](terms.en.md)).
 
 **The setup.exe version isn't signed.** Because of this:
@@ -70,17 +71,24 @@ Search for "HamonPlayer" in the Microsoft Store and install it. The Store keeps 
 After you download it, check that it's the same as the one on the distribution site. Run the following in PowerShell, and check that the value matches the table below.
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.12-setup.exe -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.15-setup.exe -Algorithm SHA256
 ```
 
 | Version | File | SHA-256 |
 |:---|:---|:---|
+| 1.0.15 | `HamonPlayer-1.0.15-setup.exe` | `337CCA9453AC49905C07BF006E2BEBE11287C783C0052D5190511088E5D118FC` |
 | 1.0.12 | `HamonPlayer-1.0.12-setup.exe` | `1EAB4210E0A627D1833E9677DB7E3956D2CFBA212F66CE133F8775B65D8F7356` |
 | 1.0.7 | `HamonPlayer-1.0.7-setup.exe` | `ADF336F82B545EF02BD2E720350FB4F4FEB27E34DB0F514315425EA955EE0CB7` |
 | 1.0.6 | `HamonPlayer-1.0.6-setup.exe` | `B13E9AE54B14B9D6CCC3D48A63316C542DA2007DB187FEB2DD5E78C8B86C77A9` |
 | 1.0.2 | `HamonPlayer-1.0.2-setup.exe` | `AC548EF931FF6A26CFA28D73B258DEC960C257FD9E5BD94D9E014228526F2D21` |
 
 If the value doesn't match, don't use the file.
+
+For a ZIP from Vector, **compare the extracted `HamonPlayer-<version>-setup.exe` with the table above.** The value of the setup.exe is the one to trust. The value of the ZIP itself is an extra check that the package is the same as the original (Vector may change file names to lowercase, so look it up by version).
+
+| Version | File | SHA-256 |
+|:---|:---|:---|
+| 1.0.15 | `HamonPlayer_1.0.15.zip` (Vector) | `6D9F8ECED9C1DE4F2331C44D13136C0B4174D1D0C897868513AAB056BB1D9998` |
 
 ### Phone version (Android)
 
@@ -105,11 +113,12 @@ You can turn **Allow from this source** off again after installing. Turn it on a
 If you download it on a PC, run the following in PowerShell and check that the value shown matches the table below.
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.12.apk -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.15.apk -Algorithm SHA256
 ```
 
 | Version | File | SHA-256 |
 |:---|:---|:---|
+| 1.0.15 | `HamonPlayer-1.0.15.apk` | `F0C7F59F242A75C382E4FAC590806F0C7CE96FE65973ACB2560CA141C3EC4125` |
 | 1.0.12 | `HamonPlayer-1.0.12.apk` | `3BB7B6FD2939D18C2451BE298D83B4D3B60D5723681490737938C3C246250A5B` |
 | 1.0.7 | `HamonPlayer-1.0.7.apk` | `1BA2A07562C9009FABD67C7AF68E1C34C4E82D7D04BDF3854F3A6FA43AC6BA95` |
 

@@ -18,6 +18,31 @@ Dates are in Japan Standard Time. The Microsoft Store version, the setup.exe ver
 
 ---
 
+## 1.0.15 — Not released yet (the date goes in on the release day)
+
+- Phone: The .NET included with HamonPlayer is now a newer version with security fixes.
+- In Help, "Terms and licenses" now shows this version as the version it applies to.
+
+---
+
+## 1.0.14 — Not released
+
+**This version was not released.** Its changes are included in 1.0.15.
+
+- The .NET included with HamonPlayer is now a newer version with security fixes.
+- In Help, the start of "How to use HamonPlayer" and of the manual now says that a small label with the song name also shows.
+- In Help, "Terms and licenses" now shows this version as the version it applies to.
+
+---
+
+## 1.0.13 — Not released
+
+**This version was not released.** Its changes are included in 1.0.15.
+
+- In Help, "Terms and licenses" now lists Vector as an official download source (it has the setup.exe version in a ZIP).
+
+---
+
 ## 1.0.12 — 2026-12-07
 
 - In Help, "Terms and licenses" now shows this version as the version it applies to.
