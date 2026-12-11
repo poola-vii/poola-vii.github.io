@@ -7,6 +7,8 @@ Nintimer 1.0.5（公開β）時点の内容です。
 
 ## 問い合わせ先
 
+**問い合わせる前に**、使い方は、公式サイトの Nintimer のページ（<https://poola-vii.github.io/nintimer/>）の「できること」と「最初に使うとき」で読めます（Store 版とポータブル版で同じです）。
+
 窓口は、poola-vii の作るソフト全体で共通の2つです。**おすすめは1つ目の <https://github.com/poola-vii/support> です。** どちらの窓口でも、**Nintimer のことだと分かるように**書いてください。
 
 | 窓口 | 向いていること |

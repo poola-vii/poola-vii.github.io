@@ -8,6 +8,8 @@ This applies to Nintimer 1.0.5 (public beta).
 
 ## How to contact us
 
+**Before you contact us**, see "What it does" and "Getting started" on the Nintimer page of the official site (<https://poola-vii.github.io/nintimer/index.en.html>) to learn how to use Nintimer. You use the Microsoft Store version and the portable version in the same way.
+
 There are two support contacts, shared by all software made by poola-vii. **We recommend the first one, <https://github.com/poola-vii/support>.** Whichever you use, **make it clear that you're writing about Nintimer.**
 
 | Contact | Best for |

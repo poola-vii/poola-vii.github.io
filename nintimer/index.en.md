@@ -97,7 +97,7 @@ Nintimer appears in Japanese when the Windows display language is Japanese, and 
 
 **Nintimer doesn't start automatically.** Start it when you give a presentation.
 
-Your settings are saved in `%APPDATA%\nintimer\config.json`. To stop using the portable version, delete `nintimer.exe` and this folder.
+Your settings are saved in `%APPDATA%\nintimer\config.json`. To stop using the portable version, delete `nintimer.exe` and this folder. On a PC that doesn't have the `nintimer` folder in `%APPDATA%`, Windows redirects the Microsoft Store version to an app-specific location (under `%LOCALAPPDATA%\Packages\`).
 
 ## If something goes wrong
 

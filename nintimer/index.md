@@ -92,7 +92,7 @@ Vector から入手した ZIP も、**展開した `nintimer.exe` を上の表�
 
 **最初は自動で起動しません。** 発表のときに起動してください。
 
-設定は `%APPDATA%\nintimer\config.json` に保存されます。ポータブル版をやめるときは、`nintimer.exe` とこのフォルダーを削除してください。
+設定は `%APPDATA%\nintimer\config.json` に保存されます。ポータブル版をやめるときは、`nintimer.exe` とこのフォルダーを削除してください。Store 版は、`%APPDATA%` に `nintimer` のフォルダーがない PC では、Windows がアプリ専用の場所（`%LOCALAPPDATA%\Packages\` の下）へ振り替えます。
 
 ## 困ったとき
 
