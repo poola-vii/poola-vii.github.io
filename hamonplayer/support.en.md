@@ -8,6 +8,8 @@ This applies to HamonPlayer 1.0.15 (public beta). It covers both the PC version 
 
 ## How to contact us
 
+**Before you contact us**, you can read how to use HamonPlayer in the app, in English or Japanese. On the PC, right-click the icon in the system tray and select **Help** > **How to use**. On the phone, tap ⋮ at the top right and select **Help** > **How to use**.
+
 There are two support contacts, shared by all software made by poola-vii. **We recommend the first one, <https://github.com/poola-vii/support>.** Whichever you use, **make it clear that you're writing about HamonPlayer.**
 
 | Contact | Best for |
