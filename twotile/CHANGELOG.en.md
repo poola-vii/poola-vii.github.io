@@ -12,7 +12,7 @@ This English changelog starts with 1.0.9, the first released version shown in En
 
 ---
 
-## 1.0.10 — Unreleased
+## 1.0.10 — 2026-12-12
 
 ### Changed
 
