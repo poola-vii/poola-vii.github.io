@@ -37,7 +37,7 @@ You must not:
 
 ## 4. Redistribution
 
-The official download sources for the Software are the Microsoft Store, https://github.com/poola-vii/HamonPlayer-releases, and Vector (only the GitHub distribution site for the phone version). <!-- TODO: Add the URL of the Vector description page as "Vector (<URL>)" (business sends it on the day it's published on Vector and the URL opens) -->We put some versions of the setup.exe version on Vector, so the version on Vector may not be the latest. **Check the official site (https://poola-vii.github.io/hamonplayer/) to see which version is the latest.**
+The official download sources for the Software are the Microsoft Store, https://github.com/poola-vii/HamonPlayer-releases, and Vector (<https://www.vector.co.jp/soft/winnt/art/se530290.html>) (only the GitHub distribution site for the phone version). We put some versions of the setup.exe version on Vector, so the version on Vector may not be the latest. **Check the official site (https://poola-vii.github.io/hamonplayer/) to see which version is the latest.**
 
 **When you recommend the Software to others, tell them where to get it instead of giving them the file.** When people get it from an official source, they can be sure it's genuine, and they can get new versions. Give them the file only if they can't use an official source.
 

@@ -54,7 +54,7 @@ Search for "HamonPlayer" in the Microsoft Store and install it. The Store keeps 
 **For PCs that can't use the Microsoft Store.** Run `HamonPlayer-<version>-setup.exe` to install it. You don't need administrator rights.
 
 - Download: <https://github.com/poola-vii/HamonPlayer-releases/releases>
-- **It's also on Vector** (a Japanese site; the ZIP includes a description, the Terms of Use, the Privacy Policy, and the Third-Party Notices, all in Japanese). We put some of the versions on Vector, so **check this page to see which version is the latest.**<!-- TODO: Add the URL of the Vector description page at the start of the parentheses after "It's also on Vector" (business sends it on the day it's published on Vector and the URL opens) -->
+- **It's also on Vector** (<https://www.vector.co.jp/soft/winnt/art/se530290.html>, a Japanese site; the ZIP includes a description, the Terms of Use, the Privacy Policy, and the Third-Party Notices, all in Japanese). We put some of the versions on Vector, so **check this page to see which version is the latest.**
 - When you recommend HamonPlayer to others, share this page instead of the file. If someone gives you the file, check that it's genuine with "Check the file you downloaded" below before you use it (the rules for sharing are in §4 of the [Terms of Use](terms.en.md)).
 
 **The setup.exe version isn't signed.** Because of this:

@@ -32,7 +32,7 @@ HamonPlayer（以下「本ソフトウェア」）は、`poola-vii`（日本在�
 
 ## 4. 再配布
 
-本ソフトウェアの公式な入手先は、Microsoft Store、<https://github.com/poola-vii/HamonPlayer-releases>、Vector です（スマホ版は GitHub の配布元だけです）。<!-- TODO: Vector の作品の説明ページの URL を「Vector（<URL>）」の形で入れる（Vector で公開されて URL が開ける日に、business から届く） -->Vector に置くのは setup.exe 版の一部の版なので、Vector の版が最新とは限りません。**最新の版がどれかは、公式サイト（<https://poola-vii.github.io/hamonplayer/>）で確かめてください。**
+本ソフトウェアの公式な入手先は、Microsoft Store、<https://github.com/poola-vii/HamonPlayer-releases>、Vector（<https://www.vector.co.jp/soft/winnt/art/se530290.html>）です（スマホ版は GitHub の配布元だけです）。Vector に置くのは setup.exe 版の一部の版なので、Vector の版が最新とは限りません。**最新の版がどれかは、公式サイト（<https://poola-vii.github.io/hamonplayer/>）で確かめてください。**
 
 **ほかの人に紹介するときは、ファイルを渡すのではなく、公式な入手先を教えてください。** 公式な入手先から入れれば、受け取る人は本物かどうかを確かめられ、新しい版も手に入れられます。ファイルを渡すのは、公式な入手先を使えない場合の手段としてください。
 
