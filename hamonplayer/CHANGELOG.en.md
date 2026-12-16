@@ -18,7 +18,7 @@ Dates are in Japan Standard Time. The Microsoft Store version, the setup.exe ver
 
 ---
 
-## 1.0.15 — Not released yet (the date goes in on the release day)
+## 1.0.15 — 2026-12-17
 
 - Phone: The .NET included with HamonPlayer is now a newer version with security fixes.
 - In Help, "Terms and licenses" now shows this version as the version it applies to.
