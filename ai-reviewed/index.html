@@ -127,7 +127,7 @@ let page=q.get('lang')==='en'||q.get('lang')==='ja'?q.get('lang'):(/^ja/i.test(n
 const mark=()=>document.querySelector('[name=mark]:checked').value;
 const localOff=-new Date().getTimezoneOffset();
 function fillTz(sel){
- const opts=[[540,'日本時間 / JST (UTC+9)'],[0,'UTC']];
+ const opts=[[540,page==='ja'?'日本時間 / JST (UTC+9)':'Japan (JST, UTC+9)'],[0,'UTC']];
  if(localOff!==540&&localOff!==0)opts.push([localOff,UI[page].local+' ('+tzName(localOff,'en')+')']);
  if(q.has('tz')&&!opts.some(o=>o[0]===+q.get('tz')))opts.push([+q.get('tz'),tzName(+q.get('tz'),'en')]);
  el('tz').innerHTML=opts.map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('');
