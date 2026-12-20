@@ -9,7 +9,7 @@
      ?lang=ja|en&model=…&when=YYYY-MM-DDTHH:MM&tz=<UTCとの差(分)>&items=typo,logic,facts,links,translation で入力欄を埋められる
      （Vault の scripts/ai-reviewed.mjs がこれで PNG を作る）。 -->
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:880px;background:#f5f8f6;color:#192e28;padding:4vw;font:16px/1.85 system-ui,"Meiryo",sans-serif}header{border-top:5px solid #006a42;padding-top:18px}small,b,h2,a{color:#006343}small{font-weight:bold;letter-spacing:.1em}h1{font-size:clamp(25px,4vw,38px);line-height:1.4;margin:12px 0}h2{font-size:21px;margin:0 0 14px}section{background:white;padding:clamp(16px,3vw,32px);margin:22px 0;border:1px solid #dbe6df;border-radius:15px}li{margin-bottom:12px}ol,ul{padding-left:1.5em}label{display:block;margin:10px 0}input,button,select{font:inherit;accent-color:#006343}input:not([type=checkbox]):not([type=radio]),select{display:block;width:100%;padding:7px;border:1px solid #9aafa5;border-radius:5px;background:white}fieldset{border:0;padding:0;margin:16px 0}fieldset label{display:inline-block;margin:4px 14px 4px 0}canvas{display:block;width:100%;margin:20px 0}button{padding:9px 20px;background:#006343;color:white;border:none;border-radius:8px;cursor:pointer}button:disabled{background:#61756d;cursor:default}output,footer{display:block;color:#455c54;font-size:14px}blockquote{margin:10px 0;border-left:4px solid #00845f;padding:10px 16px;background:#eff8f4}
+*{box-sizing:border-box}body{margin:auto;max-width:880px;background:#f5f8f6;color:#192e28;padding:4vw;font:16px/1.85 system-ui,"Meiryo",sans-serif}header{border-top:5px solid #006a42;padding-top:18px}small,b,h2,a{color:#006343}small{font-weight:bold;letter-spacing:.1em}h1{font-size:clamp(25px,4vw,38px);line-height:1.4;margin:12px 0}h2{font-size:21px;margin:0 0 14px}section{background:white;padding:clamp(16px,3vw,32px);margin:22px 0;border:1px solid #dbe6df;border-radius:15px}li{margin-bottom:12px}ol,ul{padding-left:1.5em}label{display:block;margin:10px 0}input,button,select{font:inherit;accent-color:#006343}input:not([type=checkbox]):not([type=radio]),select{display:block;width:100%;padding:7px;border:1px solid #9aafa5;border-radius:5px;background:white}fieldset{border:0;padding:0;margin:16px 0}fieldset label{display:inline-block;margin:4px 14px 4px 0}canvas{display:block;width:100%;margin:20px 0}button{padding:9px 20px;background:#006343;color:white;border:none;border-radius:8px;cursor:pointer}button:disabled{background:#b4c0ba;cursor:not-allowed}button.sub{background:white;color:#006343;border:1px solid #006343;padding:4px 12px;margin-top:6px;font-size:14px}#msg.need{color:#8a5a12;font-weight:bold}output,footer{display:block;color:#455c54;font-size:14px}blockquote{margin:10px 0;border-left:4px solid #00845f;padding:10px 16px;background:#eff8f4}
 nav{float:right;margin-top:-4px}nav button{padding:2px 12px;margin-left:6px;font-size:14px;background:white;color:#006343;border:1px solid #9aafa5}nav button[aria-pressed=true]{background:#006343;color:white;border-color:#006343}
 html:not(.en) [data-l=en],html.en [data-l=ja]{display:none!important}@media print{section{break-inside:avoid}button,nav{display:none}}
 </style>
@@ -56,7 +56,7 @@ html:not(.en) [data-l=en],html.en [data-l=ja]{display:none!important}@media prin
 <noscript>画像を作るには JavaScript が必要です。 / JavaScript is required to make the image.</noscript>
 <fieldset><legend><span data-l="ja">マークの言語</span><span data-l="en">Language of the mark</span></legend><label><input type="radio" name="mark" value="ja" checked>日本語</label><label><input type="radio" name="mark" value="en">English</label></fieldset>
 <label><span data-l="ja">最終確認に使用したAIモデル</span><span data-l="en">AI model used for the final review</span><input id="model" maxlength="48"></label>
-<label><span data-l="ja">最終確認を終えた日時</span><span data-l="en">When the final review finished</span><input id="when" type="datetime-local"></label>
+<label><span data-l="ja">最終確認を終えた日時</span><span data-l="en">When the final review finished</span><input id="when" type="datetime-local"></label><button type="button" class="sub" id="now"><span data-l="ja">今の日時を入れる</span><span data-l="en">Use the current time</span></button>
 <label><span data-l="ja">タイムゾーン</span><span data-l="en">Time zone</span><select id="tz"></select></label>
 <fieldset id="items"><legend><span data-l="ja">確認項目</span><span data-l="en">Checks</span></legend><label><input type="checkbox" value="typo"><span data-l="ja">誤字脱字</span><span data-l="en">Typos</span></label><label><input type="checkbox" value="logic"><span data-l="ja">論理の整合性</span><span data-l="en">Logic</span></label><label><input type="checkbox" value="facts"><span data-l="ja">事実確認</span><span data-l="en">Fact-check</span></label><label><input type="checkbox" value="links"><span data-l="ja">リンク</span><span data-l="en">Links</span></label><label><input type="checkbox" value="translation"><span data-l="ja">翻訳</span><span data-l="en">Translation</span></label></fieldset>
 <canvas width="1440" height="384" aria-label="AI Reviewed" id="panel"></canvas>
@@ -120,8 +120,8 @@ const L={
   date:(y,mo,d,t,z)=>MON[mo-1]+' '+(+d)+', '+y+', '+t+' '+tzName(z,'en'),
   alt:(m,dt,it)=>'Final review by AI. Model: '+m+'. Reviewed: '+dt+'. Checks: '+it+'.'}};
 const UI={
- ja:{ok:'保存できます。',need:'モデル名、現在より前の確認日時、基本の2項目（誤字脱字・論理の整合性）が必要です。',wait:'入力が終わると、ここに確認記録が出ます。',ph:'モデルの正式な表示名',local:'この端末の時刻',title:'AI Reviewed マーク｜AIによる最終確認の記録'},
- en:{ok:'Ready to save.',need:'Enter the model, a review time that is not in the future, and the two basic checks (Typos and Logic).',wait:'The record appears here when the form is complete.',ph:'Model name as shown by the tool',local:'This device',title:'AI Reviewed mark | A record of the final review by AI'}};
+ ja:{ok:'保存できます。',need:'保存するには、あと次の入力が必要です：',sep:'、',miss:{model:'モデル名',when:'確認日時（年月日と時刻をすべて）',future:'確認日時が今より後になっています。タイムゾーンも確かめてください。',typo:'「誤字脱字」のチェック',logic:'「論理の整合性」のチェック'},wait:'入力が終わると、ここに確認記録が出ます。',ph:'モデルの正式な表示名',local:'この端末の時刻',title:'AI Reviewed マーク｜AIによる最終確認の記録'},
+ en:{ok:'Ready to save.',need:'To save, still needed: ',sep:', ',miss:{model:'the model',when:'the review time (full date and time)',future:'The review time is in the future. Check the time zone too.',typo:'the Typos check',logic:'the Logic check'},wait:'The record appears here when the form is complete.',ph:'Model name as shown by the tool',local:'This device',title:'AI Reviewed mark | A record of the final review by AI'}};
 const q=new URLSearchParams(location.search);
 let page=q.get('lang')==='en'||q.get('lang')==='ja'?q.get('lang'):(/^ja/i.test(navigator.language||'')?'ja':'en');
 const mark=()=>document.querySelector('[name=mark]:checked').value;
@@ -149,14 +149,16 @@ function draw(){
  const m=el('model').value.trim(),d=el('when').value.slice(0,16),on=boxes.filter(x=>x.checked),items=on.map(x=>T.items[x.value]).join(T.sep);
  const dm=d.match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d:\d\d)$/),date=dm?T.date(dm[1],dm[2],dm[3],dm[4],z):T.none;
  const has=k=>on.some(x=>x.value===k);
- const ready=!!(m&&dm&&el('when').validity.valid&&Date.parse(d+':00'+off(z))<=Date.now()&&has('typo')&&has('logic'));
+ const okWhen=!!(dm&&el('when').validity.valid),future=okWhen&&Date.parse(d+':00'+off(z))>Date.now();
+ const miss=[!m&&'model',!okWhen&&'when',future&&'future',!has('typo')&&'typo',!has('logic')&&'logic'].filter(Boolean);
+ const ready=!miss.length;
  c.fillStyle='white';c.fillRect(0,0,1440,384);c.strokeStyle='#c6cfca';c.lineWidth=2;c.beginPath();c.roundRect(2,2,1436,380,16);c.stroke();c.fillStyle='#c6cfca';c.fillRect(358,44,2,296);
  c.strokeStyle=green;c.lineWidth=14;c.lineCap='round';c.beginPath();c.arc(180,155,102,1.25,6.19);c.stroke();
  c.beginPath();c.moveTo(216,219);c.lineTo(236,239);c.lineTo(287,181);c.stroke();
  txt('AI',169,194,113,900,green,152,'center');txt('✦',236,116,53,700,green,60,'center');txt('AI Reviewed',180,326,45,800,'#111',315,'center');
  txt(T.title,417,84,49,700);
  T.labels.forEach((s,i)=>{txt(s,417,165+i*77,35,700,'#505b56',224);txt([m||T.none,date,items||T.unsel][i],675,165+i*77,36,500,'#121918',728)});
- el('save').disabled=!ready;el('msg').textContent=ready?UI[page].ok:UI[page].need;
+ const U=UI[page];el('save').disabled=!ready;el('msg').textContent=ready?U.ok:((miss.some(k=>k!=='future')?U.need+miss.filter(k=>k!=='future').map(k=>U.miss[k]).join(U.sep)+(page==='ja'?'。':'. '):'')+(future?U.miss.future:'')).trim();el('msg').classList.toggle('need',!ready);
  if(!ready)txt(T.draft,1180,80,32,700,'#966322');
  el('alt').textContent=ready?T.alt(m,date,items):UI[page].wait}
 if(q.get('lang')==='en')document.querySelector('[name=mark][value=en]').checked=true;
@@ -165,6 +167,7 @@ if(q.has('when'))el('when').value=q.get('when').slice(0,16);
 if(q.has('items')){const s=q.get('items').split(',');boxes.forEach(b=>b.checked=s.includes(b.value))}
 if(!q.get('lang')&&page==='en')document.querySelector('[name=mark][value=en]').checked=true;
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>setPage(b.dataset.set,true));
+el('now').onclick=()=>{el('when').value=new Date(Date.now()+(+el('tz').value||0)*60000).toISOString().slice(0,16);draw()};
 document.addEventListener('input',draw);document.addEventListener('change',draw);
 setPage(page,false);
 el('save').onclick=()=>{draw();if(el('save').disabled)return;const a=document.createElement('a');a.href=p.toDataURL();a.download='AI-Reviewed-'+mark()+'-'+el('when').value.slice(0,16).replace(/[-:]/g,'')+'.png';a.click()};
