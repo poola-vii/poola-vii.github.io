@@ -1,0 +1,171 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Reviewed マーク｜AIによる最終確認の記録</title>
+<meta name="description" content="記事を公開する前に、どのAIが、いつ、何を確かめたかを1枚の画像にして本文の最後に添えるマーク。誰でも無料で作れます。">
+<meta property="og:title" content="AI Reviewed マーク｜AIによる最終確認の記録">
+<meta property="og:description" content="どのAIが、いつ、何を確かめたかを1枚の画像にして、記事の最後に添える。正確さの保証ではなく、確認の記録です。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://poola-vii.github.io/ai-reviewed/">
+<meta property="og:image" content="https://poola-vii.github.io/ai-reviewed/ogp.png"><meta name="twitter:card" content="summary_large_image">
+<!-- 文面の正は poola-vii/vault の .claude/skills/note-post/templates/ai-reviewed.html。公式サイトの ai-reviewed/index.html はその写し。
+     ?lang=ja|en&model=…&when=YYYY-MM-DDTHH:MM&tz=<UTCとの差(分)>&items=typo,logic,facts,links,translation で入力欄を埋められる
+     （Vault の scripts/ai-reviewed.mjs がこれで PNG を作る）。 -->
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:880px;background:#f5f8f6;color:#192e28;padding:4vw;font:16px/1.85 system-ui,"Meiryo",sans-serif}header{border-top:5px solid #006a42;padding-top:18px}small,b,h2,a{color:#006343}small{font-weight:bold;letter-spacing:.1em}h1{font-size:clamp(25px,4vw,38px);line-height:1.4;margin:12px 0}h2{font-size:21px;margin:0 0 14px}section{background:white;padding:clamp(16px,3vw,32px);margin:22px 0;border:1px solid #dbe6df;border-radius:15px}li{margin-bottom:12px}ol,ul{padding-left:1.5em}label{display:block;margin:10px 0}input,button,select{font:inherit;accent-color:#006343}input:not([type=checkbox]):not([type=radio]),select{display:block;width:100%;padding:7px;border:1px solid #9aafa5;border-radius:5px;background:white}fieldset{border:0;padding:0;margin:16px 0}fieldset label{display:inline-block;margin:4px 14px 4px 0}canvas{display:block;width:100%;margin:20px 0}button{padding:9px 20px;background:#006343;color:white;border:none;border-radius:8px;cursor:pointer}button:disabled{background:#61756d;cursor:default}output,footer{display:block;color:#455c54;font-size:14px}blockquote{margin:10px 0;border-left:4px solid #00845f;padding:10px 16px;background:#eff8f4}
+nav{float:right;margin-top:-4px}nav button{padding:2px 12px;margin-left:6px;font-size:14px;background:white;color:#006343;border:1px solid #9aafa5}nav button[aria-pressed=true]{background:#006343;color:white;border-color:#006343}
+html:not(.en) [data-l=en],html.en [data-l=ja]{display:none!important}@media print{section{break-inside:avoid}button,nav{display:none}}
+</style>
+<header><nav><button type="button" data-set="ja">日本語</button><button type="button" data-set="en">English</button></nav><small>AI REVIEWED MARK</small>
+<div data-l="ja"><h1>AI Reviewed マーク</h1>
+<p>記事を公開する前に、どのAIが、いつ、何を確かめたかを1枚の画像にして、本文の最後に添えるマークです。読者に確認の中身を伝えるための記録で、記事の正確さの保証や、どこかの公式の認証ではありません。誰でも、申請も連絡もなしに使えます。</p></div>
+<div data-l="en"><h1>AI Reviewed mark</h1>
+<p>A mark you add at the very end of an article before you publish it: one image that records which AI reviewed it, when, and what was checked. It tells readers what was reviewed. It does not guarantee that the article is accurate, and it is not an official certification of any kind. Anyone can use it, with no application or notice needed.</p></div></header>
+
+<section><div data-l="ja"><h2>01　使い方の約束</h2>
+<ul><li>載せるのは、公開する最終版で実際にやり終えた確認だけにする。途中までの項目は載せない。</li>
+<li>「誤字脱字」と「論理の整合性」の2つを、マークを付けるための基本条件とする。</li>
+<li>モデル名は、確認に使った環境に表示された名前をそのまま書く。分からなければ「モデル名不明」と書き、推測しない。</li>
+<li>日時は、最後の確認を終えた時刻を書く。公開予定の時刻で代用しない。</li>
+<li>確認のあとで内容を変えたら、変えたところを確かめ直し、画像も作り直す。</li>
+<li>マークは確認した記録であって、誤りが無いことの保証ではない。誤りが見つかったら記事を直す。</li></ul></div>
+<div data-l="en"><h2>01　Rules of use</h2>
+<ul><li>List only the checks you actually completed on the final version you publish. Leave out anything done only partway.</li>
+<li>Typos and Logic are the two basic conditions for adding the mark.</li>
+<li>Write the model name exactly as the tool you used shows it. If you cannot tell, write "Unknown model". Do not guess.</li>
+<li>Use the time you finished the last check, not the time you plan to publish.</li>
+<li>If you change the article after the check, check the changed parts again and make a new image.</li>
+<li>The mark is a record of what was checked, not a promise that nothing is wrong. If someone finds an error, fix the article.</li></ul></div></section>
+
+<section><div data-l="ja"><h2>02　確認項目</h2>
+<p>最終版で実施した項目だけを選びます。</p>
+<ul><li><b>誤字脱字</b>　文字の抜けや重複、変換ミス、固有名詞の表記ゆれ、数字と単位を確認する。</li>
+<li><b>論理の整合性</b>　前提と結論のつながり、本文内の矛盾、因果関係の飛躍、見出しと本文の食い違いを確認する。意見や推測が事実として読める箇所を見直す。</li>
+<li><b>事実確認</b>　検証できる事実を洗い出し、原典や公式資料など信頼できる情報源と照らし合わせる。特に数値、日付、引用、対象範囲、情報の時点に注意し、根拠のURLや資料名を書き手のために残す。記憶だけで判断した場合や、一部しか照らし合わせられなかった場合は選ばない。確かめきれなかった範囲を書き手に伝える。</li>
+<li><b>リンク</b>　本文のURLとリンクカードをすべて実際に開き、表示できること、リンク先の内容が本文の説明と合っていることを確認する。開けないURLが残る場合は選ばない。</li>
+<li><b>翻訳</b>（訳した記事のとき）　元の言語の記事と段落ごとに突き合わせ、抜け・足し・誤訳と、数値・固有名詞・引用の食い違いを確認する。もともと訳した先の言語で書かれた引用は、訳し戻しではなく原文と照らし合わせる。全文を突き合わせた場合だけ選ぶ。</li></ul></div>
+<div data-l="en"><h2>02　Checks</h2>
+<p>Select only the checks you performed on the final version.</p>
+<ul><li><b>Typos</b>　Check for missing or repeated characters, wrong words, inconsistent spellings of names, and numbers and units.</li>
+<li><b>Logic</b>　Check that conclusions follow from their premises, that the article does not contradict itself, that cause and effect do not jump, and that headings match the text. Revise places where opinions or guesses read as facts.</li>
+<li><b>Fact-check</b>　List the verifiable facts and compare them with reliable sources such as original documents and official materials. Pay special attention to numbers, dates, quotations, scope, and when the information was current. Keep the source URLs or document names for the writer. Do not select this if you relied on memory or could check only some of the facts. Tell the writer what remains unchecked.</li>
+<li><b>Links</b>　Open every URL and link card in the article. Confirm that each page loads and that its content matches what the article says about it. Do not select this if any URL fails to open.</li>
+<li><b>Translation</b> (for translated articles)　Compare the translation with the original paragraph by paragraph for omissions, additions, mistranslations, and mismatched numbers, names, and quotations. When a quotation was originally written in the target language, check it against the original wording instead of translating it back. Select this only if you compared the whole text.</li></ul></div></section>
+
+<section><div data-l="ja"><h2>03　マークを作る</h2>
+<p>実際の確認結果を入力してください。入力した内容は外へ送られません。画像はこのページの中で作り、保存されるのは下の白いパネルだけです。</p></div>
+<div data-l="en"><h2>03　Make the mark</h2>
+<p>Enter the actual results of your review. Nothing you enter is sent anywhere. The image is made inside this page, and only the white panel below is saved.</p></div>
+<noscript>画像を作るには JavaScript が必要です。 / JavaScript is required to make the image.</noscript>
+<fieldset><legend><span data-l="ja">マークの言語</span><span data-l="en">Language of the mark</span></legend><label><input type="radio" name="mark" value="ja" checked>日本語</label><label><input type="radio" name="mark" value="en">English</label></fieldset>
+<label><span data-l="ja">最終確認に使用したAIモデル</span><span data-l="en">AI model used for the final review</span><input id="model" maxlength="48"></label>
+<label><span data-l="ja">最終確認を終えた日時</span><span data-l="en">When the final review finished</span><input id="when" type="datetime-local"></label>
+<label><span data-l="ja">タイムゾーン</span><span data-l="en">Time zone</span><select id="tz"></select></label>
+<fieldset id="items"><legend><span data-l="ja">確認項目</span><span data-l="en">Checks</span></legend><label><input type="checkbox" value="typo"><span data-l="ja">誤字脱字</span><span data-l="en">Typos</span></label><label><input type="checkbox" value="logic"><span data-l="ja">論理の整合性</span><span data-l="en">Logic</span></label><label><input type="checkbox" value="facts"><span data-l="ja">事実確認</span><span data-l="en">Fact-check</span></label><label><input type="checkbox" value="links"><span data-l="ja">リンク</span><span data-l="en">Links</span></label><label><input type="checkbox" value="translation"><span data-l="ja">翻訳</span><span data-l="en">Translation</span></label></fieldset>
+<canvas width="1440" height="384" aria-label="AI Reviewed" id="panel"></canvas>
+<button disabled id="save"><span data-l="ja">PNG を保存</span><span data-l="en">Save PNG</span></button><output id="msg" aria-live="polite"></output>
+</section>
+
+<section><div data-l="ja"><h2>04　記事に入れる</h2>
+<ol><li>保存した画像を、本文のいちばん最後に1枚入れる。末尾に図や画像を置いているなら、その下に置く。著者名の近くや冒頭には置かない。すでにマークがあれば、新しいものに差し替える。</li>
+<li>代替テキスト（alt）を設定できるなら、下の文を使う。キャプションを付けられるなら、「投稿前にAIが確かめた項目の記録です。内容の正確さを保証するものではありません。」のように、マークの意味を一言添える。</li>
+<li>スマートフォンとPCで、文字が読めるか、画像が欠けていないかを確かめる。</li></ol>
+<b>代替テキスト</b></div>
+<div data-l="en"><h2>04　Add it to the article</h2>
+<ol><li>Insert the saved image once, at the very end of the article. If the article ends with a figure or image, put the mark below it. Do not put it next to the byline or at the top. If the article already has a mark, replace it with the new one.</li>
+<li>If you can set alt text, use the text below. If you can add a caption, add a short note on what the mark means, such as "A record of what an AI checked before publishing. It does not guarantee accuracy."</li>
+<li>Check on a phone and a computer that the text is readable and the image is not cut off.</li></ol>
+<b>Alt text</b></div>
+<blockquote id="alt"></blockquote>
+<p data-l="ja"><a href="https://www.help-note.com/hc/ja/articles/360010422073">note公式ヘルプ｜テキストに画像を挿入する</a></p></section>
+
+<section><div data-l="ja"><h2>05　AIに頼むとき</h2>
+<p>記事の確認と画像づくりをAIに任せるときは、このページのURLを渡して、「このページの手順で最終確認をして、AI Reviewed マークを作って」と頼んでください。以下は、そのAIに向けた手順です。</p>
+<ol><li><b>対象を確定する。</b> 依頼した人が指定した原稿と公開先を確認する。書いたのが人でもAIでも、完成した原稿を改めて読み直す。執筆に使ったモデルと、最終確認を行うモデルを区別する。</li>
+<li><b>原稿を点検する。</b> 02の項目を順に確認する。書き手の語り口、主張、意図的な表現を尊重する。許された範囲で直し、意図が変わる修正や解消できない重大な疑問は依頼した人に伝え、解決するまでマークを作らない。</li>
+<li><b>直したあとの全文を確かめ直す。</b> タイトル、見出し、本文、引用、図表の説明、リンクを含めて見直し、最後の確認を終えた時刻を記録する。</li>
+<li><b>確認記録を作る。</b> 03の作成欄を使う。モデル名は、確認に使った環境で示された名前を書く。分からなければ「モデル名不明」と書き、推測しない。時刻が分からなければ作業を止める。公開予定の時刻で代用しない。</li>
+<li><b>報告する。</b> 依頼した人に、選んだ項目、直したところ、照らし合わせた資料、確かめきれなかったことを伝える。公開や更新は、頼まれた範囲だけで行う。</li></ol>
+<p><b>このページを実行できないAIへ</b>　白地の横長の画像の左に、緑の円・星・チェックを組み合わせたマークと「AI Reviewed」の文字、右に「AIによる最終確認」と、使用モデル・最終確認日時（タイムゾーン付き）・確認項目の3行を置く。英語の記事では「Final review by AI」「Model」「Reviewed」「Checks」とし、日時は「Dec 20, 2026, 10:30 JST」の形にする。文字は正確に組み、記録と照らし合わせる。画像を作れない場合は、確認記録を文字で依頼した人に渡し、画像がまだ無いことを伝える。</p></div>
+<div data-l="en"><h2>05　When you ask an AI to do it</h2>
+<p>If you leave the review and the image to an AI, give it the URL of this page and ask: "Do a final review following this page and make an AI Reviewed mark." The steps below are for that AI.</p>
+<ol><li><b>Fix the target.</b> Confirm the manuscript and where it will be published, as the requester specified. Whether a person or an AI wrote it, read the finished manuscript again. Keep the model used for writing separate from the model doing the final review.</li>
+<li><b>Review the manuscript.</b> Go through the checks in 02 in order. Respect the writer's voice, claims, and deliberate expressions. Fix only what you are allowed to fix. Report any change that would alter the meaning, and any serious doubt you cannot resolve, to the requester, and do not make the mark until it is resolved.</li>
+<li><b>Recheck the whole text after fixing.</b> Review the title, headings, body, quotations, figure captions, and links, and record the time you finished the last check.</li>
+<li><b>Make the record.</b> Use the form in 03. Write the model name exactly as your environment states it. If you cannot tell, write "Unknown model" and do not guess. If you do not know the time, stop. Do not substitute the planned publishing time.</li>
+<li><b>Report.</b> Tell the requester which checks you selected, what you fixed, which sources you compared against, and what you could not confirm. Publish or update only as far as you were asked.</li></ol>
+<p><b>If you cannot run this page</b>　Make a wide image with a white background. On the left, place a green mark made of a circle, a star, and a check mark, with the words "AI Reviewed". On the right, write "Final review by AI" and three lines: Model, Reviewed (with time zone), and Checks. For Japanese articles, use 「AIによる最終確認」「使用モデル」「最終確認日時」「確認項目」. Typeset the text exactly and compare it with the record. If you cannot make the image, give the requester the record as text and tell them the image is not done yet.</p></div></section>
+
+<section><div data-l="ja"><h2>06　自由に使ってください</h2>
+<ul><li>マークは誰でも自由に使えます。申請も、連絡も、クレジットの表記も要りません。</li>
+<li>このページを保存して、手元で開いて使っても構いません。</li>
+<li>このマークを付けた記事の内容に、作者（poola-vii）は関わりません。</li>
+<li>形や色を変えて使う場合も、「AI Reviewed」の名前のもとで、実際にやっていない確認を載せないでください。</li></ul></div>
+<div data-l="en"><h2>06　Free to use</h2>
+<ul><li>Anyone may use the mark. No application, notice, or credit is needed.</li>
+<li>You may save this page and use it offline.</li>
+<li>The maker of this page (poola-vii) has no part in the content of articles that carry the mark.</li>
+<li>If you change its shape or colors, do not use the name "AI Reviewed" to list checks you did not actually do.</li></ul></div></section>
+<footer>AI Reviewed　/　<a href="https://poola-vii.github.io/">poola-vii</a></footer>
+<script>
+const el=id=>document.getElementById(id),p=el('panel'),c=p.getContext('2d'),green='#006638',boxes=[...document.querySelectorAll('#items input')];
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+// タイムゾーンは UTC との差(分)で持つ。540 = 日本時間
+const off=m=>(m<0?'-':'+')+String(Math.floor(Math.abs(m)/60)).padStart(2,'0')+':'+String(Math.abs(m)%60).padStart(2,'0');
+const tzName=(m,lg)=>m===540?(lg==='ja'?'日本時間':'JST'):m===0?'UTC':'UTC'+(m<0?'-':'+')+Math.floor(Math.abs(m)/60)+(Math.abs(m)%60?':'+String(Math.abs(m)%60).padStart(2,'0'):'');
+const L={
+ ja:{title:'AIによる最終確認',labels:['使用モデル','最終確認日時','確認項目'],sep:'・',none:'未入力',unsel:'未選択',draft:'作成中',
+  items:{typo:'誤字脱字',logic:'論理の整合性',facts:'事実確認',links:'リンク',translation:'翻訳'},
+  date:(y,mo,d,t,z)=>y+'年'+(+mo)+'月'+(+d)+'日 '+t+'（'+tzName(z,'ja')+'）',
+  alt:(m,dt,it)=>'AIによる最終確認。使用モデル '+m+'。確認日時 '+dt+'。確認項目 '+it+'。'},
+ en:{title:'Final review by AI',labels:['Model','Reviewed','Checks'],sep:' · ',none:'Not entered',unsel:'None',draft:'DRAFT',
+  items:{typo:'Typos',logic:'Logic',facts:'Fact-check',links:'Links',translation:'Translation'},
+  date:(y,mo,d,t,z)=>MON[mo-1]+' '+(+d)+', '+y+', '+t+' '+tzName(z,'en'),
+  alt:(m,dt,it)=>'Final review by AI. Model: '+m+'. Reviewed: '+dt+'. Checks: '+it+'.'}};
+const UI={
+ ja:{ok:'保存できます。',need:'モデル名、現在より前の確認日時、基本の2項目（誤字脱字・論理の整合性）が必要です。',wait:'入力が終わると、ここに確認記録が出ます。',ph:'モデルの正式な表示名',local:'この端末の時刻',title:'AI Reviewed マーク｜AIによる最終確認の記録'},
+ en:{ok:'Ready to save.',need:'Enter the model, a review time that is not in the future, and the two basic checks (Typos and Logic).',wait:'The record appears here when the form is complete.',ph:'Model name as shown by the tool',local:'This device',title:'AI Reviewed mark | A record of the final review by AI'}};
+const q=new URLSearchParams(location.search);
+let page=q.get('lang')==='en'||q.get('lang')==='ja'?q.get('lang'):(/^ja/i.test(navigator.language||'')?'ja':'en');
+const mark=()=>document.querySelector('[name=mark]:checked').value;
+const localOff=-new Date().getTimezoneOffset();
+function fillTz(sel){
+ const opts=[[540,'日本時間 / JST (UTC+9)'],[0,'UTC']];
+ if(localOff!==540&&localOff!==0)opts.push([localOff,UI[page].local+' ('+tzName(localOff,'en')+')']);
+ if(q.has('tz')&&!opts.some(o=>o[0]===+q.get('tz')))opts.push([+q.get('tz'),tzName(+q.get('tz'),'en')]);
+ el('tz').innerHTML=opts.map(([v,t])=>'<option value="'+v+'">'+t+'</option>').join('');
+ el('tz').value=String(sel)}
+function setPage(lg,user){
+ page=lg;document.documentElement.lang=lg;document.documentElement.classList.toggle('en',lg==='en');document.title=UI[lg].title;
+ document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.set===lg));
+ el('model').placeholder=UI[lg].ph;
+ if(user){document.querySelector('[name=mark][value='+lg+']').checked=true;const u=new URL(location.href);u.searchParams.set('lang',lg);history.replaceState(null,'',u)}
+ fillTz(el('tz').value===''?(q.has('tz')?+q.get('tz'):lg==='ja'?540:localOff):+el('tz').value);draw()}
+// 幅に収まらないときは横に潰さず、字の大きさを下げる
+function txt(s,x,y,size,w=500,color='#171c1b',max=770,align='left'){
+ const f=z=>c.font=w+' '+z+'px Arial,"Hiragino Sans","Yu Gothic","Noto Sans CJK JP",sans-serif';
+ c.fillStyle=color;c.textAlign=align;f(size);
+ for(const min=Math.round(size*.65);size>min&&c.measureText(s).width>max;)f(--size);
+ c.fillText(s,x,y,max)}
+function draw(){
+ const lg=mark(),T=L[lg],z=+el('tz').value||0;
+ const m=el('model').value.trim(),d=el('when').value.slice(0,16),on=boxes.filter(x=>x.checked),items=on.map(x=>T.items[x.value]).join(T.sep);
+ const dm=d.match(/^(\d{4})-(\d\d)-(\d\d)T(\d\d:\d\d)$/),date=dm?T.date(dm[1],dm[2],dm[3],dm[4],z):T.none;
+ const has=k=>on.some(x=>x.value===k);
+ const ready=!!(m&&dm&&el('when').validity.valid&&Date.parse(d+':00'+off(z))<=Date.now()&&has('typo')&&has('logic'));
+ c.fillStyle='white';c.fillRect(0,0,1440,384);c.strokeStyle='#c6cfca';c.lineWidth=2;c.beginPath();c.roundRect(2,2,1436,380,16);c.stroke();c.fillStyle='#c6cfca';c.fillRect(358,44,2,296);
+ c.strokeStyle=green;c.lineWidth=14;c.lineCap='round';c.beginPath();c.arc(180,155,102,1.25,6.19);c.stroke();
+ c.beginPath();c.moveTo(216,219);c.lineTo(236,239);c.lineTo(287,181);c.stroke();
+ txt('AI',169,194,113,900,green,152,'center');txt('✦',236,116,53,700,green,60,'center');txt('AI Reviewed',180,326,45,800,'#111',315,'center');
+ txt(T.title,417,84,49,700);
+ T.labels.forEach((s,i)=>{txt(s,417,165+i*77,35,700,'#505b56',224);txt([m||T.none,date,items||T.unsel][i],675,165+i*77,36,500,'#121918',728)});
+ el('save').disabled=!ready;el('msg').textContent=ready?UI[page].ok:UI[page].need;
+ if(!ready)txt(T.draft,1180,80,32,700,'#966322');
+ el('alt').textContent=ready?T.alt(m,date,items):UI[page].wait}
+if(q.get('lang')==='en')document.querySelector('[name=mark][value=en]').checked=true;
+if(q.has('model'))el('model').value=q.get('model');
+if(q.has('when'))el('when').value=q.get('when').slice(0,16);
+if(q.has('items')){const s=q.get('items').split(',');boxes.forEach(b=>b.checked=s.includes(b.value))}
+if(!q.get('lang')&&page==='en')document.querySelector('[name=mark][value=en]').checked=true;
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>setPage(b.dataset.set,true));
+document.addEventListener('input',draw);document.addEventListener('change',draw);
+setPage(page,false);
+el('save').onclick=()=>{draw();if(el('save').disabled)return;const a=document.createElement('a');a.href=p.toDataURL();a.download='AI-Reviewed-'+mark()+'-'+el('when').value.slice(0,16).replace(/[-:]/g,'')+'.png';a.click()};
+</script></html>

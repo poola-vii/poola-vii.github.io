@@ -5,7 +5,7 @@ title: poola-vii
 
 Windows 向けの小さな常駐ユーティリティを、個人で作って無償で配っています（HamonPlayer には、PC 版といっしょに使うスマホ版（Android）もあります）。Android のアプリ「ねぇチャッピー」も配っています。このサイトは、正規の入手先・サポート窓口・利用条件・プライバシーの入口です。
 
-English: [TwoTile](twotile/index.en.md) · [Nintimer](nintimer/index.en.md) · [HamonPlayer](hamonplayer/index.en.md) · [NeeChappy](https://github.com/poola-vii/NeeChappy/blob/main/README.en.md)
+English: [TwoTile](twotile/index.en.md) · [Nintimer](nintimer/index.en.md) · [HamonPlayer](hamonplayer/index.en.md) · [NeeChappy](https://github.com/poola-vii/NeeChappy/blob/main/README.en.md) · [AI Reviewed mark](ai-reviewed/?lang=en)
 
 > **TwoTile・Nintimer・HamonPlayer を、無料の公開βとして公開しています。** 気づいたことがあれば、問い合わせ窓口からお知らせください。
 
@@ -46,6 +46,12 @@ Microsoft Store の掲載ページには、Microsoft の定めにより本人の
 画面が点いていて、ロックが外れているときだけ使えます。入れる前に、README の「先に知っておいてほしいこと」を読んでください。
 
 [ねぇチャッピーについて（GitHub）](https://github.com/poola-vii/NeeChappy)
+
+### [AI Reviewed マーク](ai-reviewed/) — 記事用（無料）
+
+記事を公開する前に、どのAIが、いつ、何を確かめたかを1枚の画像にして、本文の最後に添えるマークです。正確さの保証ではなく、確認の記録です。画像はページの中で作り、入力した内容は外へ送りません。誰でも申請なしに使えます。
+
+[AI Reviewed マークを作る](ai-reviewed/)
 
 ## 入手先
 
