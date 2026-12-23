@@ -18,6 +18,28 @@ Dates are in Japan Standard Time. The Microsoft Store version, the setup.exe ver
 
 ---
 
+## 1.0.18 — Not released yet (the date goes in on the release day)
+
+- In Help, "Terms and licenses" now shows this version as the version it applies to.
+
+---
+
+## 1.0.17 — Not released
+
+**This version was not released.** Its changes are included in 1.0.18.
+
+- When an app such as LINE plays sound along with HamonPlayer, songs could pause and play 3 times, for example each day when play hours start. This is fixed. After HamonPlayer finds such an app once, it recognizes the app next time without pausing the song (sometimes it pauses once).
+
+---
+
+## 1.0.16 — Not released
+
+**This version was not released.** Its changes are included in 1.0.18.
+
+- In Help, "Terms and licenses" now gives the URL of the HamonPlayer page on Vector, in the official download sources and in the Terms of Use.
+
+---
+
 ## 1.0.15 — 2026-12-17
 
 - Phone: The .NET included with HamonPlayer is now a newer version with security fixes.

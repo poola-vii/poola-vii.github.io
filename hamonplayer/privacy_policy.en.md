@@ -4,7 +4,7 @@ title: Privacy Policy
 lang: en
 ---
 
-**Established: 2026-11-22 / Revised: 2026-12-05 (added the phone version for Android), 2026-12-11 (added Vector for distribution) / Applies to: HamonPlayer 1.0.15 (Windows version: Microsoft Store version and setup.exe version; phone version: Android)**
+**Established: 2026-11-22 / Revised: 2026-12-05 (added the phone version for Android), 2026-12-11 (added Vector for distribution) / Applies to: HamonPlayer 1.0.18 (Windows version: Microsoft Store version and setup.exe version; phone version: Android)**
 
 > **This is a reference translation.** The [Japanese version](privacy_policy.md) of this Privacy Policy is the official one. If this translation and the Japanese version differ, the Japanese version prevails (§10).
 

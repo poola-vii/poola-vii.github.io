@@ -4,7 +4,7 @@ title: Known issues
 lang: en
 ---
 
-These are the known issues in HamonPlayer 1.0.15 (public beta), and the environments where it has been tested. Issues with the PC version come first, and issues with the phone version (Android) are under "Phone version (Android)" near the end.
+These are the known issues in HamonPlayer 1.0.18 (public beta), and the environments where it has been tested. Issues with the PC version come first, and issues with the phone version (Android) are under "Phone version (Android)" near the end.
 
 If you notice anything, let us know through the [support contact](support.en.md). We'll add what we learn to this page.
 
@@ -102,7 +102,7 @@ Files that Windows can't play (damaged files, or files in a format Windows can't
 
 ### HamonPlayer may keep pausing and playing
 
-If an app plays sound along with HamonPlayer, HamonPlayer may pause and play again every few seconds. After this happens 3 times with the same app, HamonPlayer stops watching that app and keeps playing. It keeps ignoring that app after HamonPlayer restarts, as long as the app is still running. While it isn't watching, it doesn't pause even when that app really plays sound. The tooltip shows "Auto-pause ignores <name> (it plays along with HamonPlayer)." To fix this, exit that app and start it again. If that doesn't help, add the app's process name to **Apps to ignore** on the **Advanced** tab in **Settings…**.
+If an app plays sound along with HamonPlayer, HamonPlayer may pause and play again every few seconds. After this happens 3 times with the same app, HamonPlayer stops watching that app and keeps playing. It keeps ignoring that app after HamonPlayer restarts, as long as the app is still running. If only that app plays sound while no song is playing, HamonPlayer watches it again, but when it next plays along with a song, HamonPlayer stops watching it right away without pausing the song (sometimes it pauses once first). While it isn't watching, it doesn't pause even when that app really plays sound. The tooltip shows "Auto-pause ignores <name> (it plays along with HamonPlayer)." To fix this, exit that app and start it again. If that doesn't help, add the app's process name to **Apps to ignore** on the **Advanced** tab in **Settings…**.
 
 ### "Safely remove" may not work for an external drive
 

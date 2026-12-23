@@ -70,11 +70,12 @@ Microsoft Store で「HamonPlayer」を探して入れてください。更新�
 ダウンロードしたら、配布元のものと同じか確かめてください。PowerShell で次を実行し、表示された値が下の表と同じであることを見ます。
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.15-setup.exe -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.18-setup.exe -Algorithm SHA256
 ```
 
 | 版 | ファイル | SHA-256 |
 |:---|:---|:---|
+| 1.0.18 | `HamonPlayer-1.0.18-setup.exe` | `8940117654774B976C7E66EDA7DC142CF91559DF4A5FA5B8F4E1143769BF779F` |
 | 1.0.15 | `HamonPlayer-1.0.15-setup.exe` | `337CCA9453AC49905C07BF006E2BEBE11287C783C0052D5190511088E5D118FC` |
 | 1.0.12 | `HamonPlayer-1.0.12-setup.exe` | `1EAB4210E0A627D1833E9677DB7E3956D2CFBA212F66CE133F8775B65D8F7356` |
 | 1.0.7 | `HamonPlayer-1.0.7-setup.exe` | `ADF336F82B545EF02BD2E720350FB4F4FEB27E34DB0F514315425EA955EE0CB7` |
@@ -112,11 +113,12 @@ Vector から入手した ZIP も、**展開した `HamonPlayer-<版>-setup.exe`
 PC で落としたときは、PowerShell で次を実行し、表示された値が下の表と同じであることを見ます。
 
 ```pwsh
-Get-FileHash .\HamonPlayer-1.0.15.apk -Algorithm SHA256
+Get-FileHash .\HamonPlayer-1.0.18.apk -Algorithm SHA256
 ```
 
 | 版 | ファイル | SHA-256 |
 |:---|:---|:---|
+| 1.0.18 | `HamonPlayer-1.0.18.apk` | `25630294317A347B16F45AC170B4E209AB2B64EC989A80D12737E239871AC9AE` |
 | 1.0.15 | `HamonPlayer-1.0.15.apk` | `F0C7F59F242A75C382E4FAC590806F0C7CE96FE65973ACB2560CA141C3EC4125` |
 | 1.0.12 | `HamonPlayer-1.0.12.apk` | `3BB7B6FD2939D18C2451BE298D83B4D3B60D5723681490737938C3C246250A5B` |
 | 1.0.7 | `HamonPlayer-1.0.7.apk` | `1BA2A07562C9009FABD67C7AF68E1C34C4E82D7D04BDF3854F3A6FA43AC6BA95` |
