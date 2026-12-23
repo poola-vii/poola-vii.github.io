@@ -18,7 +18,7 @@ Dates are in Japan Standard Time. The Microsoft Store version, the setup.exe ver
 
 ---
 
-## 1.0.18 — Not released yet (the date goes in on the release day)
+## 1.0.18 — 2026-12-23
 
 - In Help, "Terms and licenses" now shows this version as the version it applies to.
 
